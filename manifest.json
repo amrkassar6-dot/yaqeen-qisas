@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T19:59:09+03:00",
+  "updated": "2026-12-22T20:01:19+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -525,7 +525,7 @@
       "title": "لوط عليه السلام",
       "position": 7,
       "tag": "v8",
-      "complete": false,
+      "complete": true,
       "assets": [
         {
           "file": "yaqeen-qisas-lut-01.m4a",
@@ -554,12 +554,19 @@
           "sha256": "02cb40b5276e68412483424d8657c521bfb315f09ee353d687f883dfbc455927",
           "duration_seconds": 495.64,
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v8/yaqeen-qisas-lut-04.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-lut-05.m4a",
+          "bytes": 1036937,
+          "sha256": "2d6aced65a68361005e9854f873d49e7569dcf768e6d1366babd92484bb99875",
+          "duration_seconds": 248.84,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v8/yaqeen-qisas-lut-05.m4a"
         }
       ],
-      "parts": 0,
-      "total_duration_seconds": 0,
-      "total_bytes": 0,
-      "duration_seconds_published": 2142.4
+      "parts": 5,
+      "total_duration_seconds": 2391.24,
+      "total_bytes": 9943363,
+      "duration_seconds_published": 2391.24
     },
     {
       "slug": "alyasa",
