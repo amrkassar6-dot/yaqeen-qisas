@@ -120,3 +120,12 @@ The download must return 200 with the exact byte size, with no cookies and no to
 | --- | --- | --- | --- |
 | `yaqeen-qisas-ismail-01.m4a` | 2,002,748 | 480.92 | `bdcd4a556d03421a27c748f8cf5b2472a7087537e31bc44fc63de82c10766009` |
 | `yaqeen-qisas-ismail-02.m4a` | 344,735 | 82.48 | `a4e5d4c96b14e8f21909a4d2be7e64070dab2a8c2e36f981b064ee237b0ccd08` |
+| v11 | إسحاق عليه السلام | 10 | `yaqeen-qisas-ishaq-01.m4a` … `-03.m4a` (3 parts) | 17:56 |
+
+### v11 إسحاق — the 3 assets as published
+
+| File | Bytes | Seconds | sha256 |
+| --- | --- | --- | --- |
+| `yaqeen-qisas-ishaq-01.m4a` | 2,105,150 | 505.72 | `a41ac848c90e0b35ab4f36cb2e65e79bef64cd1632ad3773e71cf5c526ccf357` |
+| `yaqeen-qisas-ishaq-02.m4a` | 1,974,985 | 473.88 | `465a5e685feef1a9bb970387cfadb8950d1014342b3871c64852961514edb616` |
+| `yaqeen-qisas-ishaq-03.m4a` | 403,944 | 96.88 | `42a6a12aa9b0fb4708a474815a14add8e874b35afd29215ffd57b6eb7491f7b9` |
