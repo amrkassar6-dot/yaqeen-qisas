@@ -27,6 +27,7 @@
 | v15 | أمم أهلكوا بعامة: أصحاب الرس وقوم يس (جزآن) | `yaqeen-qisas-umam-01.m4a` … `yaqeen-qisas-umam-02.m4a` | ٢١:٢٠ |
 | v16 | يونس عليه السلام (٤ أجزاء) | `yaqeen-qisas-yunus-01.m4a` … `yaqeen-qisas-yunus-04.m4a` | ٢٧:٣٤ |
 | v17 | موسى عليه السلام (٣٤ جزءًا) | `yaqeen-qisas-musa-01.m4a` … `yaqeen-qisas-musa-34.m4a` | ٦:٥٤:٣٥ |
+| v18 | يوشع عليه السلام (٣ أجزاء) | `yaqeen-qisas-yusha-01.m4a` … `yaqeen-qisas-yusha-03.m4a` | ٣١:٣٩ |
 
 كل فصل يُنشر كإصدار مستقل (v2، v3، …).
 

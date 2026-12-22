@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T23:19:17+03:00",
+  "updated": "2026-12-22T23:22:43+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -1152,10 +1152,10 @@
       "title": "يوشع عليه السلام",
       "position": 17,
       "tag": "v18",
-      "complete": false,
-      "parts": 2,
-      "total_duration_seconds": 1371.76,
-      "total_bytes": 5706912,
+      "complete": true,
+      "parts": 3,
+      "total_duration_seconds": 1899.12,
+      "total_bytes": 7903705,
       "assets": [
         {
           "file": "yaqeen-qisas-yusha-01.m4a",
@@ -1170,9 +1170,16 @@
           "sha256": "fc67c0d749f36e8a2b60c92841f9c16015365ec1cbb40d0a6a71a3461adb79cf",
           "duration_seconds": 681.28,
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v18/yaqeen-qisas-yusha-02.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-yusha-03.m4a",
+          "bytes": 2196793,
+          "sha256": "3a3d63456426bf31d4c4f40f5d162bf1e2a6563b538931883f48b14f1c86f4a1",
+          "duration_seconds": 527.36,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v18/yaqeen-qisas-yusha-03.m4a"
         }
       ],
-      "duration_seconds_published": 1371.76
+      "duration_seconds_published": 1899.12
     },
     {
       "slug": "alyasa",

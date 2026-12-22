@@ -200,6 +200,7 @@ Total: 2 assets, 1280.68 s (21:20), 5,327,272 bytes.
 Split notes: 001 opened on the 16-character heading «يونس عليه السلام» (joined to the first paragraph); 005 opened with the divider `* * *`, which was dropped and the narration started at character 7; 011 opened mid-dialogue with two short exchange lines, rendered together through character 95. All three openings verified present in the published audio.
 Total: 4 assets, 1654.64 s (27:34), 6,887,007 bytes.
 | v17 | موسى عليه السلام | 16 | `yaqeen-qisas-musa-01.m4a` … `-34.m4a` (34 parts) | 6:54:35 |
+| v18 | يوشع عليه السلام | 17 | `yaqeen-qisas-yusha-01.m4a` … `-03.m4a` (3 parts) | 31:39 |
 
 ### v17 موسى — the 34 assets as published
 
@@ -243,3 +244,16 @@ Total: 4 assets, 1654.64 s (27:34), 6,887,007 bytes.
 Split notes: 001 opened on the 16-character heading «موسى عليه السلام» (joined to the first paragraph); 002, 011, 012, 015, 032, 051, 058, 066, 067, 073, 079, 120 and 150 opened on quotation marks, of which 002/011/012/015/032/051/058/066/073/079/120 were split at the closing quote and 067/150 were rendered whole with the opening forced (their quotes close inside the file without a usable boundary). Files opening with the `* * *` divider (031, 147, 165, 166, 171, 178, 180) had the divider dropped and the narration started at the text.
 Re-narrations during the chapter: 127's first render dropped its opening «إِنَّا هُدْنَا إِلَيْكَ، قَالَ» and was re-rendered; 158's first render mispronounced its opening «فَلَمَّا» and was re-rendered. Both corrected versions are what the release carries.
 Total: 34 assets, 24875.24 s (6:54:35), 103,476,829 bytes.
+
+### v18 يوشع — the 3 assets as published
+
+| File | Bytes | Seconds | sha256 |
+| --- | --- | --- | --- |
+| `yaqeen-qisas-yusha-01.m4a` | 2,873,619 | 690.48 | `1000dcfe4462a1238303f0915e9863a245d333960caf27c5761184fbfa2e7529` |
+| `yaqeen-qisas-yusha-02.m4a` | 2,833,293 | 681.28 | `fc67c0d749f36e8a2b60c92841f9c16015365ec1cbb40d0a6a71a3461adb79cf` |
+| `yaqeen-qisas-yusha-03.m4a` | 2,196,793 | 527.36 | `3a3d63456426bf31d4c4f40f5d162bf1e2a6563b538931883f48b14f1c86f4a1` |
+
+Split notes: 001 opened on the chapter heading «يوشع عليه السلام» joined to the first paragraph with a comma (1,741 characters rendered against the file's 1,748 — the newline after the heading, not text removed). No other clip in the chapter contains a quotation mark, so every clip after 001 rendered whole; no `* * *` dividers occur in this chapter.
+Re-narrations during the chapter: 008's first render dropped its opening word «يَلْهَثْ» (a one-word fragment at the top of the file) and was re-rendered with the word forced and a pause after it, so the edition's verse-then-gloss repetition «…يلهث أو تتركه يلهث / يلهث: ذلك مثل القوم…» is intact. 013's first line opens on the edition's bracketed «[قَالَ :]» and the opening was forced.
+Segmentation note: clip 015 ended with a trailing page running head «يوشع عليه السلام» left over from the source's page break at the end of part 6. Read at the tail of a clip that merges straight into 016 it landed as a dangling phrase, so that head line was removed from 015 before narration (1,601 → 1,583 characters); it is a page head, not book text, and the same words are spoken at the chapter opening. Mid-clip running heads (003, 006, 010, 013) were read in place, as in earlier chapters.
+Total: 3 assets, 1899.12 s (31:39), 7,903,705 bytes.
