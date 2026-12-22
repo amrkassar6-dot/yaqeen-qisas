@@ -1534,7 +1534,7 @@
       "position": 28,
       "tag": "v28",
       "complete": false,
-      "parts": 0,
+      "parts": 1,
       "assets": [
         {
           "file": "yaqeen-qisas-isa-01.m4a",
@@ -1544,8 +1544,8 @@
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v28/yaqeen-qisas-isa-01.m4a"
         }
       ],
-      "total_duration_seconds": 0.0,
-      "total_bytes": 0,
+      "total_duration_seconds": 578.52,
+      "total_bytes": 2407304,
       "duration_seconds_published": 578.52
     }
   ]
