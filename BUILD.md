@@ -63,3 +63,31 @@ The download must return 200 with the exact byte size, with no cookies and no to
 | --- | --- | --- | --- | --- |
 | v1 | اليسع عليه السلام | 20 | `yaqeen-qisas-alyasa.m4a` | 4:10 |
 | v2 | آدم عليه السلام | 1 | `yaqeen-qisas-adam-01.m4a` … `-16.m4a` (16 parts) | 2:29:21 |
+| v6 | صالح عليه السلام | 5 | `yaqeen-qisas-salih-01.m4a` … `-06.m4a` (6 parts) | 45:59 |
+| v7 | إبراهيم عليه السلام | 6 | `yaqeen-qisas-ibrahim-01.m4a` … `-21.m4a` (21 parts) | 2:48:06 |
+
+### v7 إبراهيم — the 21 assets as published
+
+| File | Bytes | Seconds | sha256 |
+| --- | --- | --- | --- |
+| `yaqeen-qisas-ibrahim-01.m4a` | 2,179,839 | 523.56 | `46de470b7e3a2dab50919cd5841026a8fbc18893e526f91e94567f5bc73a2976` |
+| `yaqeen-qisas-ibrahim-02.m4a` | 2,135,144 | 512.84 | `245f82155f34497e4cd3befde447fe960f67bc9450a09145bf754a8145cf7032` |
+| `yaqeen-qisas-ibrahim-03.m4a` | 2,006,388 | 483.52 | `a015341a571f3a8eafb628b480f8fbe72f99dabd12e07db10c1799c5d489ba9b` |
+| `yaqeen-qisas-ibrahim-04.m4a` | 2,209,578 | 531.08 | `f1637f525e5d26f8d17fa97058ffb48e7116d646f59606e9636d490aabf223e6` |
+| `yaqeen-qisas-ibrahim-05.m4a` | 1,940,567 | 466.2 | `c33672ead3ddc9832bda3808e0b493ae7c48fd2e9628e3b11108cad6e2122b82` |
+| `yaqeen-qisas-ibrahim-06.m4a` | 2,025,103 | 485.88 | `938eed718a5003d4cc85d4afb984f3b2e802614bcb827468fc510c03ed7600e9` |
+| `yaqeen-qisas-ibrahim-07.m4a` | 2,007,241 | 481.32 | `0d7806fa7793222e797f4b3619fd276fc2037a7c5925622669728efd65b79a3e` |
+| `yaqeen-qisas-ibrahim-08.m4a` | 1,997,021 | 480.0 | `118594f156510cb4d92d95414ebbb3bfb0fc5ba49916044929b3e7c0315849d3` |
+| `yaqeen-qisas-ibrahim-09.m4a` | 2,175,152 | 522.64 | `9e4e56f2d9b96a4cad44d4c91d1a16e95cf842a4dc08d23ea8df0d28fb1b48cd` |
+| `yaqeen-qisas-ibrahim-10.m4a` | 2,104,218 | 505.6 | `7047982c663286f1cf0349ec3af94200b6324f8e2e11fbdb1a6a23a1a4ac9fb2` |
+| `yaqeen-qisas-ibrahim-11.m4a` | 2,186,429 | 525.28 | `42f250c4a49825a7de6399c57c46e395df25dd35cb65207dc337a8cfddd5dc1d` |
+| `yaqeen-qisas-ibrahim-12.m4a` | 1,921,654 | 461.36 | `9f4f3dad2fb002d0750c289345db9bc906352d0399ff860c39c16f919e386048` |
+| `yaqeen-qisas-ibrahim-13.m4a` | 2,186,331 | 525.56 | `517c1cda655095e526e925c0e38a52c0a90a0ec739c132628e8f6b3b9f5ff724` |
+| `yaqeen-qisas-ibrahim-14.m4a` | 1,753,999 | 420.88 | `f7d84ce43747a36b965b5b400a3a8184eec151bd243be0826776ef9ed796eebc` |
+| `yaqeen-qisas-ibrahim-15.m4a` | 2,029,056 | 487.72 | `f4ac13650746c2b252fe644684ce9bfed876e88080b39a95be5fde2fb55c40f5` |
+| `yaqeen-qisas-ibrahim-16.m4a` | 2,011,812 | 483.16 | `58bfa2f2f0411eed124805223bc34b14df6db05095d068ac3d464987976faeda` |
+| `yaqeen-qisas-ibrahim-17.m4a` | 2,294,253 | 551.72 | `8b666dc63ec78b88b429939827c017381310eecfc9a0b48de4682ca2cd2d2dbd` |
+| `yaqeen-qisas-ibrahim-18.m4a` | 2,014,273 | 483.96 | `3da0a9bf9f7950a8ae26529be5e87f5efac657639e0d6fbca854a7b108a0be68` |
+| `yaqeen-qisas-ibrahim-19.m4a` | 1,775,663 | 426.28 | `21da069ba7feeb4b420d2b6dd82b8122159bb8b8959115b24c782777c038d8ee` |
+| `yaqeen-qisas-ibrahim-20.m4a` | 1,980,306 | 476.0 | `0ca8fa3ebff0f079c41abead2fa48421be1b2f28178c757cc254f6a4d83226b6` |
+| `yaqeen-qisas-ibrahim-21.m4a` | 1,046,667 | 251.92 | `4649b04436136c775b12c637b4dc28e041d649e6b8e99d14b099f16e45e1a71e` |
