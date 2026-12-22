@@ -18,6 +18,7 @@
 | v6 | صالح عليه السلام (٦ أجزاء) | `yaqeen-qisas-salih-01.m4a` … `yaqeen-qisas-salih-06.m4a` | ٤٥:٥٩ |
 | v7 | إبراهيم عليه السلام (٢١ جزءًا) | `yaqeen-qisas-ibrahim-01.m4a` … `yaqeen-qisas-ibrahim-21.m4a` | ٢:٤٨ |
 | v8 | لوط عليه السلام (٥ أجزاء) | `yaqeen-qisas-lut-01.m4a` … `yaqeen-qisas-lut-05.m4a` | ٣٩:٥١ |
+| v9 | شعيب عليه السلام (٤ أجزاء) | `yaqeen-qisas-shuayb-01.m4a` … `yaqeen-qisas-shuayb-04.m4a` | ٣٦:٢٩ |
 
 كل فصل يُنشر كإصدار مستقل (v2، v3، …).
 
