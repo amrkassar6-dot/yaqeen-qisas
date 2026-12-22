@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T00:38:36+03:00",
+  "updated": "2026-12-23T00:42:03+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -1419,6 +1419,26 @@
       "total_duration_seconds": 2517.24,
       "total_bytes": 10475212,
       "duration_seconds_published": 2517.24
+    },
+    {
+      "slug": "daniyal",
+      "title": "دانيال عليه السلام",
+      "position": 25,
+      "tag": "v25",
+      "complete": true,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-daniyal-01.m4a",
+          "bytes": 2471776,
+          "sha256": "1f8a940f0209988febb6927ebf7e484b3cd317fa44db8e011329094f0e5c7144",
+          "duration_seconds": 594.12,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v25/yaqeen-qisas-daniyal-01.m4a"
+        }
+      ],
+      "parts": 1,
+      "total_duration_seconds": 594.12,
+      "total_bytes": 2471776,
+      "duration_seconds_published": 594.12
     },
     {
       "slug": "alyasa",

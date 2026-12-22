@@ -207,6 +207,7 @@ Total: 4 assets, 1654.64 s (27:34), 6,887,007 bytes.
 | v22 | داود عليه السلام | 22 | `yaqeen-qisas-dawud-01.m4a` … `-04.m4a` (4 parts) | 39:40 |
 | v23 | سليمان عليه السلام | 23 | `yaqeen-qisas-sulayman-01.m4a` … `-06.m4a` (6 parts) | 1:10:01 |
 | v24 | بيت المقدس: خرابه وعمارته | 24 | `yaqeen-qisas-bayt-01.m4a` … `-04.m4a` (4 parts) | 41:57 |
+| v25 | دانيال عليه السلام | 25 | `yaqeen-qisas-daniyal-01.m4a` (1 part) | 9:54 |
 
 ### v17 موسى — the 34 assets as published
 
@@ -341,3 +342,13 @@ Total: 6 assets, 4201.80 s (1:10:01), 17,483,993 bytes.
 Split notes: none. No clip in the chapter opens on a quotation mark, and the chapter has no `* * *` dividers anywhere. Several clips begin mid-sentence and had their openings forced (002, 007, 013, 019, 022).
 Chapter opening: 001 joins the page running head «بيت المقدس: خرابه وعمارته» to the section head «باب ذكر جماعة من أنبياء بني إسرائيل عليهم السلام» with a comma, as in حزقيل.
 Total: 4 assets, 2517.24 s (41:57), 10,475,212 bytes.
+
+### v25 دانيال — the 1 asset as published
+
+| File | Bytes | Seconds | sha256 |
+| --- | --- | --- | --- |
+| `yaqeen-qisas-daniyal-01.m4a` | 2,471,776 | 594.12 | `1f8a940f0209988febb6927ebf7e484b3cd317fa44db8e011329094f0e5c7144` |
+
+Split notes: none. No clip opens on a quotation mark and the chapter has no `* * *` dividers. 001 opens on the chapter heading «دانيال عليه السلام» followed by its section head «ذكر شيء من خبر دانيال عليه السلام», and its opening was forced because the heading sits bare above the isnad.
+Text length: the six clips hold 7,884 characters of text (7,890 counting each file's trailing line break), which is the sum of the per-clip figures used at render time.
+Total: 1 asset, 594.12 s (9:54), 2,471,776 bytes.
