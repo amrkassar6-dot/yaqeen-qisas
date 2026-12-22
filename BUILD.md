@@ -174,3 +174,15 @@ Total: 2 assets, 1231.64 s (20:31), 5,122,523 bytes.
 
 Split note: source file 001 opened on the 8-character heading «ذو الكفل»; joined to the first paragraph and narrated as one opening segment (77 chars).
 Total: 1 asset, 509.20 s (8:29), 2,116,752 bytes.
+| v15 | أمم أهلكوا بعامة: أصحاب الرس وقوم يس | 14 | `yaqeen-qisas-umam-01.m4a` … `-02.m4a` (2 parts) | 21:20 |
+
+### v15 أمم أهلكوا بعامة — the 2 assets as published
+
+| File | Bytes | Seconds | sha256 |
+| --- | --- | --- | --- |
+| `yaqeen-qisas-umam-01.m4a` | 2,090,904 | 502.92 | `ab1ce76c7199d9e518724790a82b47dfe9381f152229f1f455008d06a63d0dbf` |
+| `yaqeen-qisas-umam-02.m4a` | 3,236,368 | 777.76 | `2a00ff37e0d58a6d06ff75b8b6c03c9a6ca4e8783b9e50836238a8444d1deebe` |
+
+Split notes: 001 opened on two short heading lines («أمم أهلكوا بعامة: أصحاب الرس وقوم يس», «باب ذكر اسم من أهلكوا بعامة») joined to the first paragraph; 008 opened on a bare quotation mark and was split after the closing quote at character 45. Both openings verified present in the published audio.
+Verification note: part 2's source clip 006 came back as "no speech detected" from the transcriber. A 165-second cut of that region was re-transcribed on its own and returned the full passage («لئن لم تنتهوا لنرجمنكم… وجاء من أقصى المدينة رجل يسعى…»), so the audio is intact; the failure was in transcription.
+Total: 2 assets, 1280.68 s (21:20), 5,327,272 bytes.

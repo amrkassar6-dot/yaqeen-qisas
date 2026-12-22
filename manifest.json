@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:24:26+03:00",
+  "updated": "2026-12-22T21:29:09+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -833,10 +833,10 @@
       "title": "أمم أهلكوا بعامة: أصحاب الرس وقوم يس",
       "position": 14,
       "tag": "v15",
-      "complete": false,
-      "parts": 0,
-      "total_duration_seconds": 0,
-      "total_bytes": 0,
+      "complete": true,
+      "parts": 2,
+      "total_duration_seconds": 1280.68,
+      "total_bytes": 5327272,
       "assets": [
         {
           "file": "yaqeen-qisas-umam-01.m4a",
@@ -844,9 +844,16 @@
           "sha256": "ab1ce76c7199d9e518724790a82b47dfe9381f152229f1f455008d06a63d0dbf",
           "duration_seconds": 502.92,
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v15/yaqeen-qisas-umam-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-umam-02.m4a",
+          "bytes": 3236368,
+          "sha256": "2a00ff37e0d58a6d06ff75b8b6c03c9a6ca4e8783b9e50836238a8444d1deebe",
+          "duration_seconds": 777.76,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v15/yaqeen-qisas-umam-02.m4a"
         }
       ],
-      "duration_seconds_published": 502.92
+      "duration_seconds_published": 1280.68
     },
     {
       "slug": "alyasa",
