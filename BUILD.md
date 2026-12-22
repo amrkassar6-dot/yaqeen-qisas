@@ -208,6 +208,7 @@ Total: 4 assets, 1654.64 s (27:34), 6,887,007 bytes.
 | v23 | سليمان عليه السلام | 23 | `yaqeen-qisas-sulayman-01.m4a` … `-06.m4a` (6 parts) | 1:10:01 |
 | v24 | بيت المقدس: خرابه وعمارته | 24 | `yaqeen-qisas-bayt-01.m4a` … `-04.m4a` (4 parts) | 41:57 |
 | v25 | دانيال عليه السلام | 25 | `yaqeen-qisas-daniyal-01.m4a` (1 part) | 9:54 |
+| v26 | العزير | 26 | `yaqeen-qisas-uzayr-01.m4a` … `-02.m4a` (2 parts) | 16:40 |
 
 ### v17 موسى — the 34 assets as published
 
@@ -352,3 +353,15 @@ Total: 4 assets, 2517.24 s (41:57), 10,475,212 bytes.
 Split notes: none. No clip opens on a quotation mark and the chapter has no `* * *` dividers. 001 opens on the chapter heading «دانيال عليه السلام» followed by its section head «ذكر شيء من خبر دانيال عليه السلام», and its opening was forced because the heading sits bare above the isnad.
 Text length: the six clips hold 7,884 characters of text (7,890 counting each file's trailing line break), which is the sum of the per-clip figures used at render time.
 Total: 1 asset, 594.12 s (9:54), 2,471,776 bytes.
+
+### v26 العزير — the 2 assets as published
+
+| File | Bytes | Seconds | sha256 |
+| --- | --- | --- | --- |
+| `yaqeen-qisas-uzayr-01.m4a` | 3,067,295 | 737.36 | `960e33dc1450950e5475199497c11ce6658a66ab6f7a02e41e6164f53650dfbb` |
+| `yaqeen-qisas-uzayr-02.m4a` | 1,096,232 | 263.08 | `616dde7baf0f2472d1e073db9211b5880c26863c2c6d00370d15240a7100e288` |
+
+Split notes: none. No clip opens on a quotation mark and the chapter has no `* * *` dividers.
+Poem punctuation: two clips carry poems whose half-verses are separated by bare `*` characters inside the lines — 006 (six of them, the أبو حاتم poem) and 008 (two, «قد يصبر الحر على السيف * ويأنف الصبر على الحيف»). Each `*` was replaced by a comma for the render only, so the hemistich break lands as a pause and no star is spoken. The words are untouched and the clip files still carry the asterisks; character counts are unchanged.
+Text length: the nine clips hold 13,168 characters of text (13,177 counting each file's trailing line break).
+Total: 2 assets, 1000.44 s (16:40), 4,163,527 bytes.

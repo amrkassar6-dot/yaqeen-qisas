@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T00:46:16+03:00",
+  "updated": "2026-12-23T00:48:47+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -1445,7 +1445,7 @@
       "title": "العزير",
       "position": 26,
       "tag": "v26",
-      "complete": false,
+      "complete": true,
       "assets": [
         {
           "file": "yaqeen-qisas-uzayr-01.m4a",
@@ -1453,12 +1453,19 @@
           "sha256": "960e33dc1450950e5475199497c11ce6658a66ab6f7a02e41e6164f53650dfbb",
           "duration_seconds": 737.36,
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v26/yaqeen-qisas-uzayr-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-uzayr-02.m4a",
+          "bytes": 1096232,
+          "sha256": "616dde7baf0f2472d1e073db9211b5880c26863c2c6d00370d15240a7100e288",
+          "duration_seconds": 263.08,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v26/yaqeen-qisas-uzayr-02.m4a"
         }
       ],
-      "parts": 1,
-      "total_duration_seconds": 737.36,
-      "total_bytes": 3067295,
-      "duration_seconds_published": 737.36
+      "parts": 2,
+      "total_duration_seconds": 1000.44,
+      "total_bytes": 4163527,
+      "duration_seconds_published": 1000.44
     },
     {
       "slug": "alyasa",

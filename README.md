@@ -35,6 +35,7 @@
 | v23 | سليمان عليه السلام (٦ أجزاء) | `yaqeen-qisas-sulayman-01.m4a` … `yaqeen-qisas-sulayman-06.m4a` | ١:١٠:٠١ |
 | v24 | بيت المقدس: خرابه وعمارته (٤ أجزاء) | `yaqeen-qisas-bayt-01.m4a` … `yaqeen-qisas-bayt-04.m4a` | ٤١:٥٧ |
 | v25 | دانيال عليه السلام | `yaqeen-qisas-daniyal-01.m4a` | ٩:٥٤ |
+| v26 | العزير (جزآن) | `yaqeen-qisas-uzayr-01.m4a` … `yaqeen-qisas-uzayr-02.m4a` | ١٦:٤٠ |
 
 كل فصل يُنشر كإصدار مستقل (v2، v3، …).
 
