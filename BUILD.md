@@ -205,6 +205,7 @@ Total: 4 assets, 1654.64 s (27:34), 6,887,007 bytes.
 | v20 | حزقيل عليه السلام | 19 | `yaqeen-qisas-hizqil-01.m4a` (1 part) | 9:04 |
 | v21 | شمويل عليه السلام | 21 | `yaqeen-qisas-shamwil-01.m4a` … `-02.m4a` (2 parts) | 20:27 |
 | v22 | داود عليه السلام | 22 | `yaqeen-qisas-dawud-01.m4a` … `-04.m4a` (4 parts) | 39:40 |
+| v23 | سليمان عليه السلام | 23 | `yaqeen-qisas-sulayman-01.m4a` … `-06.m4a` (6 parts) | 1:10:01 |
 
 ### v17 موسى — the 34 assets as published
 
@@ -311,3 +312,18 @@ Total: 2 assets, 1227.24 s (20:27), 5,099,595 bytes.
 Split notes: none. No clip in the chapter opens on a quotation mark, so nothing needed a boundary call; several clips begin inside a quotation inherited from the clip before (009, 013, 016) and close it a few words in.
 Dividers: the chapter carries exactly two `* * *` lines, one in source part 1 and one in part 2, landing in clips 002 and 006. Both were stripped before rendering and the narration runs continuously across them. No other clip in the chapter has one.
 Total: 4 assets, 2380.32 s (39:40), 9,907,132 bytes.
+
+### v23 سليمان — the 6 assets as published
+
+| File | Bytes | Seconds | sha256 |
+| --- | --- | --- | --- |
+| `yaqeen-qisas-sulayman-01.m4a` | 2,529,836 | 607.84 | `305e493523c15275d04096c76485525532b7720f804c526ca68aee8b9b74e76b` |
+| `yaqeen-qisas-sulayman-02.m4a` | 3,016,596 | 724.40 | `634019b9804a3842fc8dec4f39e57e6aa0ab2154e68105356d59cb373d5d7a60` |
+| `yaqeen-qisas-sulayman-03.m4a` | 3,106,249 | 746.84 | `603320285d904a513d8f65deb2383d4dceb4486b710ed40d4e727dd765cc91bf` |
+| `yaqeen-qisas-sulayman-04.m4a` | 2,845,291 | 683.88 | `d3cdd485b902f9d39b7169be59f13aaf43bedcd85bbf182b110992d4ee34de0a` |
+| `yaqeen-qisas-sulayman-05.m4a` | 2,922,389 | 703.36 | `a20801a7e302ef480c01368a513a84bac643b96ae0e1743480901dddc5442968` |
+| `yaqeen-qisas-sulayman-06.m4a` | 3,063,632 | 735.48 | `3eaff0fc130a9734e15462dd745c4d6a31c7fd243729884897f895af87045cef` |
+
+Split notes: none. No clip in the chapter opens on a quotation mark. Several begin mid-verse or mid-sentence and had their openings forced (002, 008, 009, 013, 014, 016, 017, 022, 024, 025, 031, 032, 035); each continues the clip before it.
+Dividers: the chapter carries three `* * *` lines, in clips 007 (char 48), 017 (810) and 020 (1322). Each was stripped before rendering. 007 is the awkward one: it opens on a four-word fragment that closes a sentence begun in 006 («قال: فصب الله عليهم المطر»), so the fragment is kept and the divider removed; 017 and 020 sit between complete sentences and join cleanly.
+Total: 6 assets, 4201.80 s (1:10:01), 17,483,993 bytes.

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T00:19:32+03:00",
+  "updated": "2026-12-23T00:23:07+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -1329,7 +1329,7 @@
       "title": "سليمان عليه السلام",
       "position": 23,
       "tag": "v23",
-      "complete": false,
+      "complete": true,
       "assets": [
         {
           "file": "yaqeen-qisas-sulayman-01.m4a",
@@ -1365,12 +1365,19 @@
           "sha256": "a20801a7e302ef480c01368a513a84bac643b96ae0e1743480901dddc5442968",
           "duration_seconds": 703.36,
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v23/yaqeen-qisas-sulayman-05.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-sulayman-06.m4a",
+          "bytes": 3063632,
+          "sha256": "3eaff0fc130a9734e15462dd745c4d6a31c7fd243729884897f895af87045cef",
+          "duration_seconds": 735.48,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v23/yaqeen-qisas-sulayman-06.m4a"
         }
       ],
-      "parts": 5,
-      "total_duration_seconds": 3466.32,
-      "total_bytes": 14420361,
-      "duration_seconds_published": 3466.32
+      "parts": 6,
+      "total_duration_seconds": 4201.8,
+      "total_bytes": 17483993,
+      "duration_seconds_published": 4201.8
     },
     {
       "slug": "alyasa",
