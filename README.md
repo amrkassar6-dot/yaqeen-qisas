@@ -15,6 +15,7 @@
 | v3 | إدريس عليه السلام | `yaqeen-qisas-idris.m4a` | ٥:٥٢ |
 | v4 | نوح عليه السلام (١١ جزءًا) | `yaqeen-qisas-nuh-01.m4a` … `yaqeen-qisas-nuh-11.m4a` | ١:٣٥ |
 | v5 | هود عليه السلام (٦ أجزاء) | `yaqeen-qisas-hud-01.m4a` … `yaqeen-qisas-hud-06.m4a` | ٥٠:٣٣ |
+| v6 | صالح عليه السلام (٦ أجزاء) | `yaqeen-qisas-salih-01.m4a` … `yaqeen-qisas-salih-06.m4a` | ٤٥:٥٩ |
 
 كل فصل يُنشر كإصدار مستقل (v2، v3، …).
 
