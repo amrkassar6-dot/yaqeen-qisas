@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T18:34:28+03:00",
+  "updated": "2026-12-22T18:35:50+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -166,7 +166,7 @@
       "title": "نوح عليه السلام",
       "position": 3,
       "tag": "v4",
-      "complete": false,
+      "complete": true,
       "assets": [
         {
           "file": "yaqeen-qisas-nuh-01.m4a",
@@ -237,9 +237,18 @@
           "sha256": "cb6b0077280d04f7e9f96baf1e57e4a2036930c7e391d1aa5965373aa46c3822",
           "duration_seconds": 437.8,
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v4/yaqeen-qisas-nuh-10.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-nuh-11.m4a",
+          "bytes": 1659891,
+          "sha256": "0b0639839e93a38d8dbb5ccf048600508a85cf6cae11a10bcd1d08dd9074a941",
+          "duration_seconds": 398.88,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v4/yaqeen-qisas-nuh-11.m4a"
         }
       ],
-      "duration_seconds_published": 5297.24
+      "parts": 11,
+      "total_duration_seconds": 5696.12,
+      "total_bytes": 23682783
     },
     {
       "slug": "alyasa",
