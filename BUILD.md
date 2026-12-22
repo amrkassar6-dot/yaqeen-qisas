@@ -91,3 +91,14 @@ The download must return 200 with the exact byte size, with no cookies and no to
 | `yaqeen-qisas-ibrahim-19.m4a` | 1,775,663 | 426.28 | `21da069ba7feeb4b420d2b6dd82b8122159bb8b8959115b24c782777c038d8ee` |
 | `yaqeen-qisas-ibrahim-20.m4a` | 1,980,306 | 476.0 | `0ca8fa3ebff0f079c41abead2fa48421be1b2f28178c757cc254f6a4d83226b6` |
 | `yaqeen-qisas-ibrahim-21.m4a` | 1,046,667 | 251.92 | `4649b04436136c775b12c637b4dc28e041d649e6b8e99d14b099f16e45e1a71e` |
+| v8 | لوط عليه السلام | 7 | `yaqeen-qisas-lut-01.m4a` … `-05.m4a` (5 parts) | 39:51 |
+
+### v8 لوط — the 5 assets as published
+
+| File | Bytes | Seconds | sha256 |
+| --- | --- | --- | --- |
+| `yaqeen-qisas-lut-01.m4a` | 2,262,998 | 544.56 | `f88b0818d49472dce9a67bc4ba30c1f9ed20a8d80138ea5507bd962b249b0924` |
+| `yaqeen-qisas-lut-02.m4a` | 2,335,711 | 561.36 | `37d54a96424cdb4e45830e5d413a59767ba78fb4da108a207f3146f3c01c7996` |
+| `yaqeen-qisas-lut-03.m4a` | 2,246,810 | 540.84 | `a6f67a2a84941c7b695955001ac0a5ad731ff525cee7eb5f46ce9c228cbc8f08` |
+| `yaqeen-qisas-lut-04.m4a` | 2,060,907 | 495.64 | `02cb40b5276e68412483424d8657c521bfb315f09ee353d687f883dfbc455927` |
+| `yaqeen-qisas-lut-05.m4a` | 1,036,937 | 248.84 | `2d6aced65a68361005e9854f873d49e7569dcf768e6d1366babd92484bb99875` |
