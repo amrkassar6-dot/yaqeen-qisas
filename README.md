@@ -25,6 +25,7 @@
 | v13 | أيوب عليه السلام (جزآن) | `yaqeen-qisas-ayyub-01.m4a` … `yaqeen-qisas-ayyub-02.m4a` | ٢٠:٣١ |
 | v14 | ذو الكفل | `yaqeen-qisas-dhulkifl-01.m4a` | ٨:٢٩ |
 | v15 | أمم أهلكوا بعامة: أصحاب الرس وقوم يس (جزآن) | `yaqeen-qisas-umam-01.m4a` … `yaqeen-qisas-umam-02.m4a` | ٢١:٢٠ |
+| v16 | يونس عليه السلام (٤ أجزاء) | `yaqeen-qisas-yunus-01.m4a` … `yaqeen-qisas-yunus-04.m4a` | ٢٧:٣٤ |
 
 كل فصل يُنشر كإصدار مستقل (v2، v3، …).
 

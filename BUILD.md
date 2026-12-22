@@ -186,3 +186,16 @@ Total: 1 asset, 509.20 s (8:29), 2,116,752 bytes.
 Split notes: 001 opened on two short heading lines («أمم أهلكوا بعامة: أصحاب الرس وقوم يس», «باب ذكر اسم من أهلكوا بعامة») joined to the first paragraph; 008 opened on a bare quotation mark and was split after the closing quote at character 45. Both openings verified present in the published audio.
 Verification note: part 2's source clip 006 came back as "no speech detected" from the transcriber. A 165-second cut of that region was re-transcribed on its own and returned the full passage («لئن لم تنتهوا لنرجمنكم… وجاء من أقصى المدينة رجل يسعى…»), so the audio is intact; the failure was in transcription.
 Total: 2 assets, 1280.68 s (21:20), 5,327,272 bytes.
+| v16 | يونس عليه السلام | 15 | `yaqeen-qisas-yunus-01.m4a` … `-04.m4a` (4 parts) | 27:34 |
+
+### v16 يونس — the 4 assets as published
+
+| File | Bytes | Seconds | sha256 |
+| --- | --- | --- | --- |
+| `yaqeen-qisas-yunus-01.m4a` | 2,038,624 | 490.48 | `a73186328f47d396b93e68c0a5d8ff0d17f5efcf62d4ee82ba558bbcffc65bc4` |
+| `yaqeen-qisas-yunus-02.m4a` | 2,018,036 | 484.84 | `3e400007ba71d889a3ce478462b183233fcf66473fdcb83efeae36273f31237f` |
+| `yaqeen-qisas-yunus-03.m4a` | 2,030,948 | 487.80 | `fdf8a5ca4f728fad71eaecfb990b9d3133eef144131b569fc7dce41a532fc44c` |
+| `yaqeen-qisas-yunus-04.m4a` | 799,399 | 191.52 | `fc5b2015a7aee60264b9c534e8f4d8cbed9c47045e47ce743a446a8f355e7443` |
+
+Split notes: 001 opened on the 16-character heading «يونس عليه السلام» (joined to the first paragraph); 005 opened with the divider `* * *`, which was dropped and the narration started at character 7; 011 opened mid-dialogue with two short exchange lines, rendered together through character 95. All three openings verified present in the published audio.
+Total: 4 assets, 1654.64 s (27:34), 6,887,007 bytes.
