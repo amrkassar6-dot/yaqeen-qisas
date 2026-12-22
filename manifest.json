@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:08:30+03:00",
+  "updated": "2026-12-22T20:11:15+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -573,7 +573,7 @@
       "title": "شعيب عليه السلام",
       "position": 8,
       "tag": "v9",
-      "complete": false,
+      "complete": true,
       "assets": [
         {
           "file": "yaqeen-qisas-shuayb-01.m4a",
@@ -595,12 +595,19 @@
           "sha256": "465f172d5949bfa4309618f11e132718869ddf8f9c52a16f3ecc9dd7518729a1",
           "duration_seconds": 503.76,
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v9/yaqeen-qisas-shuayb-03.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-shuayb-04.m4a",
+          "bytes": 2802203,
+          "sha256": "3e2618d2489a698b273a3cfcaa2afbcd92b03a667e1b7c2a5b7c29e7c4981830",
+          "duration_seconds": 673.88,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v9/yaqeen-qisas-shuayb-04.m4a"
         }
       ],
-      "parts": 0,
-      "total_duration_seconds": 0,
-      "total_bytes": 0,
-      "duration_seconds_published": 1514.84
+      "parts": 4,
+      "total_duration_seconds": 2188.72,
+      "total_bytes": 9104632,
+      "duration_seconds_published": 2188.72
     },
     {
       "slug": "alyasa",
