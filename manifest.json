@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:11:15+03:00",
+  "updated": "2026-12-22T20:13:19+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -608,6 +608,26 @@
       "total_duration_seconds": 2188.72,
       "total_bytes": 9104632,
       "duration_seconds_published": 2188.72
+    },
+    {
+      "slug": "ismail",
+      "title": "إسماعيل عليه السلام",
+      "position": 9,
+      "tag": "v10",
+      "complete": false,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-ismail-01.m4a",
+          "bytes": 2002748,
+          "sha256": "bdcd4a556d03421a27c748f8cf5b2472a7087537e31bc44fc63de82c10766009",
+          "duration_seconds": 480.92,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v10/yaqeen-qisas-ismail-01.m4a"
+        }
+      ],
+      "parts": 0,
+      "total_duration_seconds": 0,
+      "total_bytes": 0,
+      "duration_seconds_published": 480.92
     },
     {
       "slug": "alyasa",
