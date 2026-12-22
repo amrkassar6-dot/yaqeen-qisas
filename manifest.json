@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:20:31+03:00",
+  "updated": "2026-12-22T20:22:31+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -641,7 +641,7 @@
       "title": "إسحاق عليه السلام",
       "position": 10,
       "tag": "v11",
-      "complete": false,
+      "complete": true,
       "assets": [
         {
           "file": "yaqeen-qisas-ishaq-01.m4a",
@@ -656,12 +656,19 @@
           "sha256": "465a5e685feef1a9bb970387cfadb8950d1014342b3871c64852961514edb616",
           "duration_seconds": 473.88,
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v11/yaqeen-qisas-ishaq-02.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ishaq-03.m4a",
+          "bytes": 403944,
+          "sha256": "42a6a12aa9b0fb4708a474815a14add8e874b35afd29215ffd57b6eb7491f7b9",
+          "duration_seconds": 96.88,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v11/yaqeen-qisas-ishaq-03.m4a"
         }
       ],
-      "parts": 0,
-      "total_duration_seconds": 0,
-      "total_bytes": 0,
-      "duration_seconds_published": 979.6
+      "parts": 3,
+      "total_duration_seconds": 1076.48,
+      "total_bytes": 4484079,
+      "duration_seconds_published": 1076.48
     },
     {
       "slug": "alyasa",
