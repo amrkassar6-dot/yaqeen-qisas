@@ -153,3 +153,14 @@ The download must return 200 with the exact byte size, with no cookies and no to
 Part 11 was re-narrated and replaced in place on 2026-12-22: the first clip had dropped the opening of source part 041 (the quoted verse «أبى في القدوم عليه أو يحكم الله لي»). The corrected clip was spliced onto the rest of the part, the old asset was deleted from the release, and the manifest bytes/sha256 were updated, so the release carries one copy only.
 Split note: source file 049 opened on a bare quotation mark; it was split after the closing quote at character 58 and merged, so the verse survived.
 Total: 14 assets, 6,737.12 s (1:52:17), 28,023,292 bytes.
+| v13 | أيوب عليه السلام | 12 | `yaqeen-qisas-ayyub-01.m4a` … `-02.m4a` (2 parts) | 20:31 |
+
+### v13 أيوب — the 2 assets as published
+
+| File | Bytes | Seconds | sha256 |
+| --- | --- | --- | --- |
+| `yaqeen-qisas-ayyub-01.m4a` | 2,169,091 | 521.68 | `da24fa05a8afea407f6a977ec673ebd67065d6491a2044523f8aab7338c71ec4` |
+| `yaqeen-qisas-ayyub-02.m4a` | 2,953,432 | 709.96 | `653cf7a353217165686b66ab20a98708317e54ed0c201d71dcfa113f23984004` |
+
+Split note: source file 001 opened on the 16-character heading «أيوب عليه السلام»; the heading was joined to the first paragraph and narrated as one short opening segment (98 chars), so it survived.
+Total: 2 assets, 1231.64 s (20:31), 5,122,523 bytes.
