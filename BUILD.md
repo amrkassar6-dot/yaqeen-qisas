@@ -15,7 +15,7 @@ This note is for any agent adding the next chapter of قصص الأنبياء. I
 
 - `tools speak` is **main-agent only**. A task agent cannot call it. Send the text to main in a **message body** — `speak` takes text, it cannot read a file — and main returns one `.m4a`.
 - Voice: **Charon**, chosen by Amr. Use the same voice and identical delivery instructions for every chunk of every chapter.
-- Split at sentence boundaries (and at commas inside very long sentences), each chunk well under 600 characters, so no call approaches the speak ceiling.
+- Split at sentence boundaries (and at commas inside very long sentences) into delivery files of **at most 2,400 characters** — that is the measured ceiling for one narration call at this voice (4,096 characters is the stated limit but a 3,799-character call failed, and the audio cap bites first). Send three files per message.
 - Generate every chunk, concatenate in order, and encode **once** at the end. One re-encode, not one per chunk.
 
 ## 3. Encode
@@ -51,8 +51,15 @@ sha256sum /tmp/dl.m4a         # must equal the sha256 GitHub prints on the relea
 
 The download must return 200 with the exact byte size, with no cookies and no token.
 
-## 6. Published so far
+## 6. Delivery limits worth knowing
+
+- A message between agents carries at most 20 MB, so a finished chapter comes back in batches, one .m4a per batch of three files.
+- The browser cannot upload a file over 25 MiB, which is why a long chapter is published as ordered parts in one release.
+- Never re-narrate to fix one letter: record it in CORRECTIONS.md instead.
+
+## 7. Published so far
 
 | Tag | Chapter | Book position | Asset | Duration |
 | --- | --- | --- | --- | --- |
 | v1 | اليسع عليه السلام | 20 | `yaqeen-qisas-alyasa.m4a` | 4:10 |
+| v2 | آدم عليه السلام | 1 | `yaqeen-qisas-adam-01.m4a` … `-16.m4a` (16 parts) | 2:29:21 |
