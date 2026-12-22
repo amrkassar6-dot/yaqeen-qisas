@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T02:07:04+03:00",
+  "updated": "2026-12-23T02:10:51+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -1533,8 +1533,8 @@
       "title": "عيسى بن مريم عليه السلام",
       "position": 28,
       "tag": "v28",
-      "complete": false,
-      "parts": 22,
+      "complete": true,
+      "parts": 23,
       "assets": [
         {
           "file": "yaqeen-qisas-isa-01.m4a",
@@ -1689,11 +1689,18 @@
           "sha256": "53ae61be2034819fc00d1f67fd972b4d96dacca6e288676964c8363de9486906",
           "duration_seconds": 547.12,
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v28/yaqeen-qisas-isa-22.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-isa-23.m4a",
+          "bytes": 1558298,
+          "sha256": "cb5980bc19b070b6b1db478d796d374dd0c290fd4b30f9acf64884337ff22121",
+          "duration_seconds": 373.32,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v28/yaqeen-qisas-isa-23.m4a"
         }
       ],
-      "total_duration_seconds": 13511.64,
-      "total_bytes": 56212768,
-      "duration_seconds_published": 13511.64
+      "total_duration_seconds": 13884.96,
+      "total_bytes": 57771066,
+      "duration_seconds_published": 13884.96
     }
   ]
 }

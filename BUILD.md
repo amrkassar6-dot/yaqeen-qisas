@@ -382,3 +382,41 @@ Poem punctuation: two clips carry poems whose half-verses are separated by bare 
 Brackets: clip 022 opens a long bracketed editorial insertion from the source (the ابن عساكر passage on دمشق) whose closing bracket sits at the chapter's last line, so the pair spans 022 into 023. It was read straight through and no bracket was spoken.
 Text length: the 23 clips hold 34,374 characters of text (34,397 counting each file's trailing line break).
 Total: 4 assets, 2622.16 s (43:42), 10,913,239 bytes.
+
+### v28 عيسى بن مريم عليه السلام — the 23 assets as published
+
+| File | Bytes | Seconds | sha256 |
+| --- | --- | --- | --- |
+| `yaqeen-qisas-isa-01.m4a` | 2,407,304 | 578.52 | `1112770f260e85a4f5836c56253b5421de5b94e9684d4619ab53f03b0812b16d` |
+| `yaqeen-qisas-isa-02.m4a` | 2,456,052 | 589.68 | `be9f30a2219b910fcb0ba13cca685b9a048b2d1c255e95695f22b9a0f688b6dc` |
+| `yaqeen-qisas-isa-03.m4a` | 2,456,519 | 589.24 | `8f0a9c531837c96367232ef58efc3aeea8b846a847ca907d37729e97fe13d50b` |
+| `yaqeen-qisas-isa-04.m4a` | 2,590,112 | 623.20 | `8baea63b5903e06e979147d08de9a5c5a09db86803c70db521b0688984a68077` |
+| `yaqeen-qisas-isa-05.m4a` | 2,265,047 | 543.56 | `7f018f7ff21ee0cd8838695da5ca247cae600b09041cf83b72e2a0f65dcd6e27` |
+| `yaqeen-qisas-isa-06.m4a` | 2,384,705 | 573.80 | `ee312734466ade91018a5620dc4e37983e4b24f68fc4163864c38602e46ef178` |
+| `yaqeen-qisas-isa-07.m4a` | 2,288,550 | 549.88 | `695ee15f3b86402bc86e41a547b7f79d16c8fda99311e2751d1727e702d4a179` |
+| `yaqeen-qisas-isa-08.m4a` | 2,604,835 | 625.96 | `31100f721ee82fd25596ad5b582e18fe3458cf45003fed4e0fb6854125be9172` |
+| `yaqeen-qisas-isa-09.m4a` | 2,929,770 | 704.16 | `04174f848b0659c3ec979a66a12ed3c7ef20d9cd854b899351725ab952e9967f` |
+| `yaqeen-qisas-isa-10.m4a` | 2,936,097 | 706.04 | `84207badddedcb8caebbabcf42240c4b3090212e7c9453fbc0901ef6f73e4307` |
+| `yaqeen-qisas-isa-11.m4a` | 2,753,760 | 662.48 | `fc188a0ca3daea4a45dc7e2148f1a9931c30fa967a3a33f58bb318026c7fccb9` |
+| `yaqeen-qisas-isa-12.m4a` | 2,861,144 | 687.80 | `a78657ecefa93b40b2b5c13e42ae15f1d607909dd8f8f77fe7f636d3872f6cba` |
+| `yaqeen-qisas-isa-13.m4a` | 2,823,520 | 679.44 | `cb7b9b69c44629b378c38ab453bf4a0a78ce531ca729e4c5b3f3687af42f15b1` |
+| `yaqeen-qisas-isa-14.m4a` | 2,462,433 | 591.84 | `1e8eef30a085925bd1d40566cf4e1ca16a87aaefc1c90ab16435d11ff33e02e7` |
+| `yaqeen-qisas-isa-15.m4a` | 2,732,353 | 656.48 | `c4c62d081becdd9eb189bf8ef62aa557e8e80534d4359ac56cff4c3e39dc358c` |
+| `yaqeen-qisas-isa-16.m4a` | 2,416,599 | 580.44 | `03c8420dd46001b6e85ab9175be3f5670a7775299ac574fa9d7250cebc3caf95` |
+| `yaqeen-qisas-isa-17.m4a` | 2,542,990 | 612.08 | `ce40075ef5286932f0ca7c6ede01eba0f4ae59cff73b7ed6afae1904d02e7f51` |
+| `yaqeen-qisas-isa-18.m4a` | 2,383,074 | 573.00 | `71193dc60b68e0734d6fb2ffbec08d1cee92bb2c7c5ab4217eb28b634c6ea81a` |
+| `yaqeen-qisas-isa-19.m4a` | 2,521,743 | 606.48 | `0af97d272f418e66540ab65130485f5732e88974d88068484877428a9b1f1376` |
+| `yaqeen-qisas-isa-20.m4a` | 2,466,612 | 593.08 | `95a62e809ac3f277b4cbc4a3af6d0718c755fa2933f32fbbcb72431aeb4963e9` |
+| `yaqeen-qisas-isa-21.m4a` | 2,651,699 | 637.36 | `03c820980d342dc5e9478a955b8c45665619d724dd101e6631237e7f438d84ba` |
+| `yaqeen-qisas-isa-22.m4a` | 2,277,850 | 547.12 | `53ae61be2034819fc00d1f67fd972b4d96dacca6e288676964c8363de9486906` |
+| `yaqeen-qisas-isa-23.m4a` | 1,558,298 | 373.32 | `cb5980bc19b070b6b1db478d796d374dd0c290fd4b30f9acf64884337ff22121` |
+
+Split notes: none; the chapter is 123 clips grouped into 23 parts. No clip opens on a quotation mark. Many clips begin mid-sentence and had their openings forced; the ones that split a phrase, a verse or an isnad across a cut are 003-006, 020, 028, 029, 035, 042, 043, 052, 055-057, 061, 062, 072, 077, 081, 088, 089, 097, 100, 107, 112, 116, 117. 001 joins the page running head «عيسى بن مريم عليه السلام» to the chapter's first line; 085 and 122 open on bare section heads («فصل» and «بيان بناء بيت لحم والقمامة») and had those heads forced so they read as headings.
+Dividers: the chapter carries two `* * *` lines, in clips 008 (char 406) and 077 (char 163). Both stripped. 008 sits between the close of the زكريا aside and a fresh verse quote; 077 sits between the close of the إعجاز argument and «والمقصود أن عيسى…».
+Running head: the page head «عيسى بن مريم عليه السلام» appears 39 times in the source, once per page, and every occurrence is stripped.
+Bare `*` inside lines: eight clips, two different treatments, words untouched and character counts unchanged. Verse separators inside quoted Qur'an became full stops — 036 (five), 039 (four), 040 (six), 041 (two), 113 (one). Hemistich breaks inside poems became commas — 089 (one), 090 (two), 106 (one).
+Brackets: the source's editorial insertions (e.g. 019's «[وَرَاسَلَتْهُ]», 022's long ابن عساكر passage whose bracket closes at 023's last line, 085's and 123's bracketed words) were read straight through; no bracket is spoken.
+Corrections: one, recorded as CORRECTIONS.md entry 2. The last page of the source repeats two paragraphs of the creed's close (356 characters); the second copy, which falls after «آمين», was removed, so clip 123 carries the creed's introduction, the creed, and the book's closing line once. Clips 001-122 are unchanged by it.
+Known render variances, recorded and not re-rendered: 028 «مخصرة» read «مختصرة»; 035's opening lost the connector «أن»; 056 «يبيد» read «يبدي»; 097 «موتِه» transcribed «موتي»; 120 «ضِينَا» read «دينا»; 123 «لابث» transcribed «لابسًا». Part 23 also runs at 14.8-16.4 chars/sec against 12.4-14.1 on part 22, same voice and delivery.
+Text length: the 123 clips hold 181,473 characters of text (181,596 counting each file's trailing line break).
+Total: 23 assets, 13884.96 s (3:51:25), 57,771,066 bytes.
