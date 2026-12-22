@@ -203,6 +203,7 @@ Total: 4 assets, 1654.64 s (27:34), 6,887,007 bytes.
 | v18 | يوشع عليه السلام | 17 | `yaqeen-qisas-yusha-01.m4a` … `-03.m4a` (3 parts) | 31:39 |
 | v19 | الخضر وإلياس عليهما السلام | 18 | `yaqeen-qisas-khidr-01.m4a` … `-06.m4a` (6 parts) | 1:08:04 |
 | v20 | حزقيل عليه السلام | 19 | `yaqeen-qisas-hizqil-01.m4a` (1 part) | 9:04 |
+| v21 | شمويل عليه السلام | 21 | `yaqeen-qisas-shamwil-01.m4a` … `-02.m4a` (2 parts) | 20:27 |
 
 ### v17 موسى — the 34 assets as published
 
@@ -285,3 +286,14 @@ Split note: 002 opened on a straight quotation mark and was rendered in two piec
 Segmentation note: the clip I cut for 001 started at the section head «باب ذكر جماعة من أنبياء بني إسرائيل بعد موسى» because my running-head strip also removed the prophet's name line above it. The narrator prepended the head and forced it, so the clip opens «حزقيل عليه السلام، باب ذكر جماعة…» and the chapter announces its prophet.
 Source note: the chapter's last words are the fragment «وهذه:» with which the source part ends; nothing follows it in the book, since اليسع opens on its own heading. It is left as printed rather than trimmed, and it is the only place where a chapter ends mid-phrase.
 Total: 1 asset, 544.64 s (9:04), 2,265,676 bytes.
+
+### v21 شمويل — the 2 assets as published
+
+| File | Bytes | Seconds | sha256 |
+| --- | --- | --- | --- |
+| `yaqeen-qisas-shamwil-01.m4a` | 2,994,866 | 720.96 | `49d2eded193ce184baeaf595307b00418ea5d51dd19f0cfd89b300f610dfe76c` |
+| `yaqeen-qisas-shamwil-02.m4a` | 2,104,729 | 506.28 | `119afcbfa40f2d12f7f787e9067e08fc0326ed03f34069c54873618680130014` |
+
+Split note: 004 opened on a straight quotation mark and was rendered in two pieces, the verse to its closing quote at character 80 of the file and the commentary after it. No other clip began on a quotation mark. This chapter quotes with straight ASCII marks throughout, and several clips inherit an open mark from the clip before (005 from 004, 008 from 007); those read straight through with nothing inserted.
+Name note: the source prints «شمويل», and the render pronounces it «شموئيل» with a hamza, a recognised spelling of the same name. Left as rendered rather than forced to the printed form.
+Total: 2 assets, 1227.24 s (20:27), 5,099,595 bytes.
