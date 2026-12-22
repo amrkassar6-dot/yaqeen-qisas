@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T00:58:15+03:00",
+  "updated": "2026-12-23T01:00:35+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -1472,7 +1472,7 @@
       "title": "زكريا عليه السلام",
       "position": 27,
       "tag": "v27",
-      "complete": false,
+      "complete": true,
       "assets": [
         {
           "file": "yaqeen-qisas-zakariya-01.m4a",
@@ -1494,12 +1494,19 @@
           "sha256": "306be8e2b07b0a7dc23c53a78123acec948601024a228ab7ba6e737f98968ba0",
           "duration_seconds": 691.16,
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v27/yaqeen-qisas-zakariya-03.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-zakariya-04.m4a",
+          "bytes": 2380338,
+          "sha256": "010018370e245417f4d3a23ce83f61ddc2257253106114854adbf730e7ca4f8c",
+          "duration_seconds": 572.2,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v27/yaqeen-qisas-zakariya-04.m4a"
         }
       ],
-      "parts": 3,
-      "total_duration_seconds": 2049.96,
-      "total_bytes": 8532901,
-      "duration_seconds_published": 2049.96
+      "parts": 4,
+      "total_duration_seconds": 2622.16,
+      "total_bytes": 10913239,
+      "duration_seconds_published": 2622.16
     },
     {
       "slug": "alyasa",

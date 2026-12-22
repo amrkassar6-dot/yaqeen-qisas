@@ -365,3 +365,20 @@ Split notes: none. No clip opens on a quotation mark and the chapter has no `* *
 Poem punctuation: two clips carry poems whose half-verses are separated by bare `*` characters inside the lines — 006 (six of them, the أبو حاتم poem) and 008 (two, «قد يصبر الحر على السيف * ويأنف الصبر على الحيف»). Each `*` was replaced by a comma for the render only, so the hemistich break lands as a pause and no star is spoken. The words are untouched and the clip files still carry the asterisks; character counts are unchanged.
 Text length: the nine clips hold 13,168 characters of text (13,177 counting each file's trailing line break).
 Total: 2 assets, 1000.44 s (16:40), 4,163,527 bytes.
+
+### v27 زكريا عليه السلام — the 4 assets as published
+
+| File | Bytes | Seconds | sha256 |
+| --- | --- | --- | --- |
+| `yaqeen-qisas-zakariya-01.m4a` | 2,752,202 | 662.00 | `8f762025a21ebc85d701c7194e75057e0cda43aabab57b236e7c6469a4d7e691` |
+| `yaqeen-qisas-zakariya-02.m4a` | 2,903,345 | 696.80 | `ab8009ec28d2cfa67ced83c7654db9a42637887d2aeb38d3ef8686c1cf34b319` |
+| `yaqeen-qisas-zakariya-03.m4a` | 2,877,354 | 691.16 | `306be8e2b07b0a7dc23c53a78123acec948601024a228ab7ba6e737f98968ba0` |
+| `yaqeen-qisas-zakariya-04.m4a` | 2,380,338 | 572.20 | `010018370e245417f4d3a23ce83f61ddc2257253106114854adbf730e7ca4f8c` |
+
+Split notes: none. No clip in the chapter opens on a quotation mark. Five clips begin exactly where the clip before them stopped mid-sentence (003, 004, 005, 006 and 020), so their openings were forced to carry the continuation; the other clips open on a sentence boundary. 001 joins the page running head «زكريا عليه السلام» to the chapter's first line, and 003 needed its smoothed opening re-rendered because the forced head ran into the sentence.
+Dividers: the chapter carries two `* * *` lines, in clips 009 (char 0) and 014 (char 555). Each was stripped before rendering. 009 opens the clip on the divider, so the clip begins on the sentence after it; 014 has the divider between two complete sentences.
+Running heads: two page running heads sat at clip boundaries, one at the tail of 003 and one at the head of 014. Both were dropped, as a page header is not narration.
+Poem punctuation: two clips carry poems whose half-verses are separated by bare `*` characters inside the lines (003 and 010). Each `*` was replaced by a comma for the render only, so the hemistich break lands as a pause and no star is spoken. 021 carries a single lone `*` standing between two prose paragraphs; it is a paragraph separator rather than a hemistich break, and it became a full stop for the render only. The words are untouched and the clip files still carry the asterisks; character counts are unchanged.
+Brackets: clip 022 opens a long bracketed editorial insertion from the source (the ابن عساكر passage on دمشق) whose closing bracket sits at the chapter's last line, so the pair spans 022 into 023. It was read straight through and no bracket was spoken.
+Text length: the 23 clips hold 34,374 characters of text (34,397 counting each file's trailing line break).
+Total: 4 assets, 2622.16 s (43:42), 10,913,239 bytes.
