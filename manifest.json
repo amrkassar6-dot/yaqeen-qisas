@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T18:16:00+03:00",
+  "updated": "2026-12-22T18:18:00+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -140,6 +140,26 @@
       "parts": 16,
       "total_duration_seconds": 8961.16,
       "total_bytes": 37278343
+    },
+    {
+      "slug": "idris",
+      "title": "إدريس عليه السلام",
+      "position": 2,
+      "tag": "v3",
+      "complete": true,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-idris.m4a",
+          "bytes": 1464019,
+          "sha256": "b5487a93a0a4284a958870aba6bd18d517911fbd05614d8fe603890100a6e5d8",
+          "duration_seconds": 352.08,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v3/yaqeen-qisas-idris.m4a"
+        }
+      ],
+      "duration_seconds_published": 352.08,
+      "parts": 1,
+      "total_duration_seconds": 352.08,
+      "total_bytes": 1464019
     },
     {
       "slug": "alyasa",
