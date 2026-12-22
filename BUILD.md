@@ -199,3 +199,47 @@ Total: 2 assets, 1280.68 s (21:20), 5,327,272 bytes.
 
 Split notes: 001 opened on the 16-character heading «يونس عليه السلام» (joined to the first paragraph); 005 opened with the divider `* * *`, which was dropped and the narration started at character 7; 011 opened mid-dialogue with two short exchange lines, rendered together through character 95. All three openings verified present in the published audio.
 Total: 4 assets, 1654.64 s (27:34), 6,887,007 bytes.
+| v17 | موسى عليه السلام | 16 | `yaqeen-qisas-musa-01.m4a` … `-34.m4a` (34 parts) | 6:54:35 |
+
+### v17 موسى — the 34 assets as published
+
+| File | Bytes | Seconds | sha256 |
+| --- | --- | --- | --- |
+| `yaqeen-qisas-musa-01.m4a` | 3,097,302 | 744.44 | `8fcb82ba69435eefa8a8fed49fbdc5cf31f4a7311cb114c2175abdb5f7ca2a39` |
+| `yaqeen-qisas-musa-02.m4a` | 3,043,892 | 731.52 | `4456cd2fa8cb5bdd6d821466d7af2cc7791d144ffbb331d392203ef7bdc6d3ee` |
+| `yaqeen-qisas-musa-03.m4a` | 3,163,077 | 759.92 | `022082b30cd04cc93e071897bbc90b5c809a4ef90955eae30d8616c330fd3407` |
+| `yaqeen-qisas-musa-04.m4a` | 3,059,653 | 734.64 | `59381a36eb841c2a90e9ca37d0d09fa0fd2befe72807e383f136d4b7ac5cd728` |
+| `yaqeen-qisas-musa-05.m4a` | 3,272,492 | 786.16 | `15bae1ec502878908905f8eeea292b00b4fd48b9fbed48f5bb377679a1fa6c4a` |
+| `yaqeen-qisas-musa-06.m4a` | 3,072,755 | 738.56 | `7bc0a727d43e6340378795d6dc160e8883cb025ab3948bafb03e545105104f72` |
+| `yaqeen-qisas-musa-07.m4a` | 3,109,131 | 747.52 | `799f62a78263de944c96881c4fe780f1c4356408280146813460b75a521cfa13` |
+| `yaqeen-qisas-musa-08.m4a` | 3,225,959 | 775.40 | `8e42b1a376ed4f6be7955e825e102380fd1ea0de4256c8fbcab88a0f00caa5e1` |
+| `yaqeen-qisas-musa-09.m4a` | 2,974,042 | 715.16 | `6ad738267633c4426cacbf428e96c85962b1925118b73c4174065cf0a2235c8c` |
+| `yaqeen-qisas-musa-10.m4a` | 3,117,572 | 749.52 | `45c653db6d6e599b70aeaa9fb2101499711f946c35ac787923371d8192d663de` |
+| `yaqeen-qisas-musa-11.m4a` | 3,089,357 | 743.56 | `e5805c94b85b4baf57262c3c27804016fd1ccf55cd7f4a45bf0fcd61cfed5431` |
+| `yaqeen-qisas-musa-12.m4a` | 3,142,099 | 756.08 | `51fb4d74083f2393b7c4e376ebcba0f671c25de9e14f93cbc8fe232b64b2df20` |
+| `yaqeen-qisas-musa-13.m4a` | 2,983,767 | 717.12 | `cd9207bdfcd75ff071912b333d86001fdea0f788283e8b7ea8c2d8a375cd5e4a` |
+| `yaqeen-qisas-musa-14.m4a` | 3,131,583 | 752.72 | `3ba28c0229ff2f142aeba98816ffe13733e9ce93600403c4c1df30e7448a856c` |
+| `yaqeen-qisas-musa-15.m4a` | 2,740,640 | 658.24 | `8e2ddc0402e000b513d42d467e9492b1a7b4b7d0eee061e1be03d8343f707d7b` |
+| `yaqeen-qisas-musa-16.m4a` | 3,006,346 | 722.60 | `6661c0dd2f20f70546e2b6580c4050c3a2d1267ec960c930d40304469032d1f6` |
+| `yaqeen-qisas-musa-17.m4a` | 3,015,504 | 725.00 | `e31dd35e4d622939e984dec6bee1ebd17e112073401ad3f10ff60ce4f3a84a74` |
+| `yaqeen-qisas-musa-18.m4a` | 2,934,629 | 705.60 | `4ebea2e4a1990f74512f79d2d23e5234a8b86940a8cc2ffdbf07fe9571c136f1` |
+| `yaqeen-qisas-musa-19.m4a` | 2,980,804 | 717.00 | `51d6db8364ba2902d41c55fe2e6bd0e3c3240a781b41aa2be6207b9bda072086` |
+| `yaqeen-qisas-musa-20.m4a` | 3,161,971 | 760.56 | `912e06a11a3e5a8df69d2130abb4009d7eaa1fbd590c3d5a0a7577bd6519ffe1` |
+| `yaqeen-qisas-musa-21.m4a` | 3,139,488 | 753.60 | `834b5e34bfc137ce04fcb6d75ccdea9a9c3ae5b0ad031567b96a4dd449de9bd4` |
+| `yaqeen-qisas-musa-22.m4a` | 3,270,092 | 785.80 | `3d7cd07be7389757891cb89463f93e95dc66cefd9eaec30de860b9375e320f8a` |
+| `yaqeen-qisas-musa-23.m4a` | 3,466,186 | 834.08 | `9b3b35ddf579ca47817faffb547f17c3f6af6fa17e3b078c6bdb76c690817a54` |
+| `yaqeen-qisas-musa-24.m4a` | 3,054,288 | 734.48 | `92f5211330b6513f5c111db7c498604a4ea13264858dd59d7662676055e8cdb7` |
+| `yaqeen-qisas-musa-25.m4a` | 3,155,578 | 758.56 | `d25a2e3b722b209e48119f2b94483fb626d44b8c1ed4061fd52e522d978255bc` |
+| `yaqeen-qisas-musa-26.m4a` | 3,027,381 | 728.72 | `42b9a58210e6b9ebcdb06d1ad5c720a4f79094f76b7e605d4839b8a0be469780` |
+| `yaqeen-qisas-musa-27.m4a` | 3,106,054 | 746.76 | `38c1c485bd7850d28248e74b1317474658a6a86ab877439a5f962da59823853b` |
+| `yaqeen-qisas-musa-28.m4a` | 3,234,857 | 777.64 | `61549d246aa419dae17eebdc6252c42ed08a1c0ccbf869bc2b827f528585c2e1` |
+| `yaqeen-qisas-musa-29.m4a` | 3,121,123 | 750.16 | `7c68b881352d331af32baa491c2d1fea6aafe59ea950527a3c8b276bd565fb3b` |
+| `yaqeen-qisas-musa-30.m4a` | 2,599,511 | 624.88 | `fa7977caeedc96eb5f4579ae01985f6ab2905c5dc5218616315a2b7f71f9ed76` |
+| `yaqeen-qisas-musa-31.m4a` | 3,033,000 | 729.48 | `f0a10af7d74e46820f2ca0ae3254f5ab514b289aa2d6157561981c246c25e00c` |
+| `yaqeen-qisas-musa-32.m4a` | 3,082,307 | 740.72 | `3796203d34983e059fe1a734e4142dca2f82b632a54ebd93dc816a3b2be0efac` |
+| `yaqeen-qisas-musa-33.m4a` | 3,065,248 | 736.72 | `7f03835c321a572cbdd8e47ef7bd5b3bf1b037c7f3456e6670707dc88b216a77` |
+| `yaqeen-qisas-musa-34.m4a` | 1,799,141 | 432.32 | `7324066cb9900fb7beaf6323140f8cbc3be19cd6f30b1f71182e7721ba4d686b` |
+
+Split notes: 001 opened on the 16-character heading «موسى عليه السلام» (joined to the first paragraph); 002, 011, 012, 015, 032, 051, 058, 066, 067, 073, 079, 120 and 150 opened on quotation marks, of which 002/011/012/015/032/051/058/066/073/079/120 were split at the closing quote and 067/150 were rendered whole with the opening forced (their quotes close inside the file without a usable boundary). Files opening with the `* * *` divider (031, 147, 165, 166, 171, 178, 180) had the divider dropped and the narration started at the text.
+Re-narrations during the chapter: 127's first render dropped its opening «إِنَّا هُدْنَا إِلَيْكَ، قَالَ» and was re-rendered; 158's first render mispronounced its opening «فَلَمَّا» and was re-rendered. Both corrected versions are what the release carries.
+Total: 34 assets, 24875.24 s (6:54:35), 103,476,829 bytes.

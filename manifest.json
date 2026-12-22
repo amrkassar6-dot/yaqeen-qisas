@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T23:07:51+03:00",
+  "updated": "2026-12-22T23:11:05+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -901,10 +901,10 @@
       "title": "موسى عليه السلام",
       "position": 16,
       "tag": "v17",
-      "complete": false,
-      "parts": 0,
-      "total_duration_seconds": 0,
-      "total_bytes": 0,
+      "complete": true,
+      "parts": 34,
+      "total_duration_seconds": 24875.24,
+      "total_bytes": 103476829,
       "assets": [
         {
           "file": "yaqeen-qisas-musa-01.m4a",
@@ -1136,9 +1136,16 @@
           "sha256": "7f03835c321a572cbdd8e47ef7bd5b3bf1b037c7f3456e6670707dc88b216a77",
           "duration_seconds": 736.72,
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-33.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-34.m4a",
+          "bytes": 1799141,
+          "sha256": "7324066cb9900fb7beaf6323140f8cbc3be19cd6f30b1f71182e7721ba4d686b",
+          "duration_seconds": 432.32,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-34.m4a"
         }
       ],
-      "duration_seconds_published": 24442.92
+      "duration_seconds_published": 24875.24
     },
     {
       "slug": "alyasa",
