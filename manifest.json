@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T18:35:50+03:00",
+  "updated": "2026-12-22T18:37:48+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -249,6 +249,23 @@
       "parts": 11,
       "total_duration_seconds": 5696.12,
       "total_bytes": 23682783
+    },
+    {
+      "slug": "hud",
+      "title": "هود عليه السلام",
+      "position": 4,
+      "tag": "v5",
+      "complete": false,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-hud-01.m4a",
+          "bytes": 2189480,
+          "sha256": "09649d308d6fe8313a806330787508423bfc8359c3f5cad29d0613660a214ee3",
+          "duration_seconds": 526.32,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v5/yaqeen-qisas-hud-01.m4a"
+        }
+      ],
+      "duration_seconds_published": 526.32
     },
     {
       "slug": "alyasa",
