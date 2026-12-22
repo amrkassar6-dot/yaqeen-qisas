@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T18:14:19+03:00",
+  "updated": "2026-12-22T18:16:00+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -22,8 +22,7 @@
       "title": "آدم عليه السلام",
       "position": 1,
       "tag": "v2",
-      "complete": false,
-      "duration_seconds_published": 7665.24,
+      "complete": true,
       "assets": [
         {
           "file": "yaqeen-qisas-adam-01.m4a",
@@ -115,8 +114,32 @@
           "sha256": "832027ecda00375be1e9f13d984b294c59c2c8bb77eb494a6f0ba1da33698ed9",
           "duration_seconds": 513.16,
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v2/yaqeen-qisas-adam-13.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-adam-14.m4a",
+          "bytes": 2187115,
+          "sha256": "52490543dbff3fc217ee508ca43610fd25e5a004111a70e5a84d1cf0a3006852",
+          "duration_seconds": 526.16,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v2/yaqeen-qisas-adam-14.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-adam-15.m4a",
+          "bytes": 2154667,
+          "sha256": "df662434e36daa38d89b91d702286e6ef22c76811be3119f2c930c2fe3c02fd6",
+          "duration_seconds": 517.68,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v2/yaqeen-qisas-adam-15.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-adam-16.m4a",
+          "bytes": 1049741,
+          "sha256": "816e860c931e8e02d54737a16e2ba60171b16854a05ec63a51f797dd5d3e9311",
+          "duration_seconds": 252.08,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v2/yaqeen-qisas-adam-16.m4a"
         }
-      ]
+      ],
+      "parts": 16,
+      "total_duration_seconds": 8961.16,
+      "total_bytes": 37278343
     },
     {
       "slug": "alyasa",
