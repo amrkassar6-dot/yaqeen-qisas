@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T00:35:52+03:00",
+  "updated": "2026-12-23T00:38:36+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -1384,7 +1384,7 @@
       "title": "بيت المقدس: خرابه وعمارته",
       "position": 24,
       "tag": "v24",
-      "complete": false,
+      "complete": true,
       "assets": [
         {
           "file": "yaqeen-qisas-bayt-01.m4a",
@@ -1406,12 +1406,19 @@
           "sha256": "92511a2ec1ebaa3e0b52661d1b7db2a3d0d91a220f293fa530e67e12cf5e2f5a",
           "duration_seconds": 649.32,
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v24/yaqeen-qisas-bayt-03.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-bayt-04.m4a",
+          "bytes": 2176691,
+          "sha256": "c16dfe280c78f4c662e1df0c25ea9de769ce2f359b455096d109ab8e6fe26a22",
+          "duration_seconds": 523.0,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v24/yaqeen-qisas-bayt-04.m4a"
         }
       ],
-      "parts": 3,
-      "total_duration_seconds": 1994.24,
-      "total_bytes": 8298521,
-      "duration_seconds_published": 1994.24
+      "parts": 4,
+      "total_duration_seconds": 2517.24,
+      "total_bytes": 10475212,
+      "duration_seconds_published": 2517.24
     },
     {
       "slug": "alyasa",

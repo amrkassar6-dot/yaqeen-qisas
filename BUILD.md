@@ -206,6 +206,7 @@ Total: 4 assets, 1654.64 s (27:34), 6,887,007 bytes.
 | v21 | شمويل عليه السلام | 21 | `yaqeen-qisas-shamwil-01.m4a` … `-02.m4a` (2 parts) | 20:27 |
 | v22 | داود عليه السلام | 22 | `yaqeen-qisas-dawud-01.m4a` … `-04.m4a` (4 parts) | 39:40 |
 | v23 | سليمان عليه السلام | 23 | `yaqeen-qisas-sulayman-01.m4a` … `-06.m4a` (6 parts) | 1:10:01 |
+| v24 | بيت المقدس: خرابه وعمارته | 24 | `yaqeen-qisas-bayt-01.m4a` … `-04.m4a` (4 parts) | 41:57 |
 
 ### v17 موسى — the 34 assets as published
 
@@ -327,3 +328,16 @@ Total: 4 assets, 2380.32 s (39:40), 9,907,132 bytes.
 Split notes: none. No clip in the chapter opens on a quotation mark. Several begin mid-verse or mid-sentence and had their openings forced (002, 008, 009, 013, 014, 016, 017, 022, 024, 025, 031, 032, 035); each continues the clip before it.
 Dividers: the chapter carries three `* * *` lines, in clips 007 (char 48), 017 (810) and 020 (1322). Each was stripped before rendering. 007 is the awkward one: it opens on a four-word fragment that closes a sentence begun in 006 («قال: فصب الله عليهم المطر»), so the fragment is kept and the divider removed; 017 and 020 sit between complete sentences and join cleanly.
 Total: 6 assets, 4201.80 s (1:10:01), 17,483,993 bytes.
+
+### v24 بيت المقدس — the 4 assets as published
+
+| File | Bytes | Seconds | sha256 |
+| --- | --- | --- | --- |
+| `yaqeen-qisas-bayt-01.m4a` | 2,828,801 | 679.44 | `9a67eeed8b6f0b6803f908ef03923a7384673d7e0c0a9f8419ca3287e530605b` |
+| `yaqeen-qisas-bayt-02.m4a` | 2,768,644 | 665.48 | `0b5eb09c4b5dda39ef6ad7593f84dd2ae4084ddaf9c85ce137c627cf8b775749` |
+| `yaqeen-qisas-bayt-03.m4a` | 2,701,076 | 649.32 | `92511a2ec1ebaa3e0b52661d1b7db2a3d0d91a220f293fa530e67e12cf5e2f5a` |
+| `yaqeen-qisas-bayt-04.m4a` | 2,176,691 | 523.00 | `c16dfe280c78f4c662e1df0c25ea9de769ce2f359b455096d109ab8e6fe26a22` |
+
+Split notes: none. No clip in the chapter opens on a quotation mark, and the chapter has no `* * *` dividers anywhere. Several clips begin mid-sentence and had their openings forced (002, 007, 013, 019, 022).
+Chapter opening: 001 joins the page running head «بيت المقدس: خرابه وعمارته» to the section head «باب ذكر جماعة من أنبياء بني إسرائيل عليهم السلام» with a comma, as in حزقيل.
+Total: 4 assets, 2517.24 s (41:57), 10,475,212 bytes.
