@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T01:31:26+03:00",
+  "updated": "2026-12-23T01:34:22+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -1534,7 +1534,7 @@
       "position": 28,
       "tag": "v28",
       "complete": false,
-      "parts": 10,
+      "parts": 11,
       "assets": [
         {
           "file": "yaqeen-qisas-isa-01.m4a",
@@ -1605,11 +1605,18 @@
           "sha256": "84207badddedcb8caebbabcf42240c4b3090212e7c9453fbc0901ef6f73e4307",
           "duration_seconds": 706.04,
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v28/yaqeen-qisas-isa-10.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-isa-11.m4a",
+          "bytes": 2753760,
+          "sha256": "fc188a0ca3daea4a45dc7e2148f1a9931c30fa967a3a33f58bb318026c7fccb9",
+          "duration_seconds": 662.48,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v28/yaqeen-qisas-isa-11.m4a"
         }
       ],
-      "total_duration_seconds": 6084.04,
-      "total_bytes": 25318991,
-      "duration_seconds_published": 6084.04
+      "total_duration_seconds": 6746.52,
+      "total_bytes": 28072751,
+      "duration_seconds_published": 6746.52
     }
   ]
 }
