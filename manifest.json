@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T23:40:45+03:00",
+  "updated": "2026-12-22T23:44:37+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -1235,6 +1235,26 @@
       "total_duration_seconds": 4084.88,
       "total_bytes": 16994704,
       "duration_seconds_published": 4084.88
+    },
+    {
+      "slug": "hizqil",
+      "title": "حزقيل عليه السلام",
+      "position": 19,
+      "tag": "v20",
+      "complete": true,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-hizqil-01.m4a",
+          "bytes": 2265676,
+          "sha256": "dcd5ff36c4e86ffd860fa1d079635badaeb20cedc0c25c4d5f32c1ab80d5d9e4",
+          "duration_seconds": 544.64,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v20/yaqeen-qisas-hizqil-01.m4a"
+        }
+      ],
+      "parts": 1,
+      "total_duration_seconds": 544.64,
+      "total_bytes": 2265676,
+      "duration_seconds_published": 544.64
     },
     {
       "slug": "alyasa",

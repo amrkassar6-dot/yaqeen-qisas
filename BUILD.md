@@ -202,6 +202,7 @@ Total: 4 assets, 1654.64 s (27:34), 6,887,007 bytes.
 | v17 | موسى عليه السلام | 16 | `yaqeen-qisas-musa-01.m4a` … `-34.m4a` (34 parts) | 6:54:35 |
 | v18 | يوشع عليه السلام | 17 | `yaqeen-qisas-yusha-01.m4a` … `-03.m4a` (3 parts) | 31:39 |
 | v19 | الخضر وإلياس عليهما السلام | 18 | `yaqeen-qisas-khidr-01.m4a` … `-06.m4a` (6 parts) | 1:08:04 |
+| v20 | حزقيل عليه السلام | 19 | `yaqeen-qisas-hizqil-01.m4a` (1 part) | 9:04 |
 
 ### v17 موسى — the 34 assets as published
 
@@ -273,3 +274,14 @@ Total: 3 assets, 1899.12 s (31:39), 7,903,705 bytes.
 Split notes: no clip in this chapter opens on a quotation mark and every clip carries balanced « », so all 37 clips rendered whole and no split or forced opening was needed. 001 opens on the section head «ذكر قصتي الخضر وإلياس عليهما السلام» rather than on the page running head «الخضر وإلياس عليهما السلام»: the two lines name the same pair, and joining them would announce the chapter twice in four seconds. The running head is stripped from every part, as usual. 036 starts mid-verse because the Qur'anic quotation opened at the end of 035 («حم تنزيل الكتاب من الله العزيز») and continues into it; 036 also carries the source's straight ASCII quote marks, one of which the edition leaves unclosed.
 Re-narrations during the chapter: 034's first render said «ولعجب أن الحاكم» instead of the source's «والعجب أن الحاكم» and was re-rendered with the opening forced. 036's first render failed because the speech generator hit its per-minute clip limit for the account; it was re-run singly and the re-run is what the release carries. 010 carries the edition's own spelling «الْخُضَرُ» in «فقال الْخُضَرُ: يا طالب العلم» where the chapter otherwise writes «الْخَضِرُ»; that inconsistency is the printed edition's and was left as printed.
 Total: 6 assets, 4084.88 s (1:08:04), 16,994,704 bytes.
+
+### v20 حزقيل — the 1 asset as published
+
+| File | Bytes | Seconds | sha256 |
+| --- | --- | --- | --- |
+| `yaqeen-qisas-hizqil-01.m4a` | 2,265,676 | 544.64 | `dcd5ff36c4e86ffd860fa1d079635badaeb20cedc0c25c4d5f32c1ab80d5d9e4` |
+
+Split note: 002 opened on a straight quotation mark and was rendered in two pieces, the verse to its closing quote at character 88 of the file and the commentary after it. The other four clips rendered whole. This chapter quotes with straight ASCII marks throughout and carries no « » at all.
+Segmentation note: the clip I cut for 001 started at the section head «باب ذكر جماعة من أنبياء بني إسرائيل بعد موسى» because my running-head strip also removed the prophet's name line above it. The narrator prepended the head and forced it, so the clip opens «حزقيل عليه السلام، باب ذكر جماعة…» and the chapter announces its prophet.
+Source note: the chapter's last words are the fragment «وهذه:» with which the source part ends; nothing follows it in the book, since اليسع opens on its own heading. It is left as printed rather than trimmed, and it is the only place where a chapter ends mid-phrase.
+Total: 1 asset, 544.64 s (9:04), 2,265,676 bytes.

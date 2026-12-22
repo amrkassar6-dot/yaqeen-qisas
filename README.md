@@ -29,6 +29,7 @@
 | v17 | موسى عليه السلام (٣٤ جزءًا) | `yaqeen-qisas-musa-01.m4a` … `yaqeen-qisas-musa-34.m4a` | ٦:٥٤:٣٥ |
 | v18 | يوشع عليه السلام (٣ أجزاء) | `yaqeen-qisas-yusha-01.m4a` … `yaqeen-qisas-yusha-03.m4a` | ٣١:٣٩ |
 | v19 | الخضر وإلياس عليهما السلام (٦ أجزاء) | `yaqeen-qisas-khidr-01.m4a` … `yaqeen-qisas-khidr-06.m4a` | ١:٠٨:٠٤ |
+| v20 | حزقيل عليه السلام | `yaqeen-qisas-hizqil-01.m4a` | ٩:٠٤ |
 
 كل فصل يُنشر كإصدار مستقل (v2، v3، …).
 
