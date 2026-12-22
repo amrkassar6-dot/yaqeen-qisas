@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T18:56:35+03:00",
+  "updated": "2026-12-22T18:58:00+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -309,7 +309,7 @@
       "title": "صالح عليه السلام",
       "position": 5,
       "tag": "v6",
-      "complete": false,
+      "complete": true,
       "assets": [
         {
           "file": "yaqeen-qisas-salih-01.m4a",
@@ -345,11 +345,20 @@
           "sha256": "48fb63c1d026de2c6169b6f17dd4b31e71b11dc492087fa18bfe086fea3adecf",
           "duration_seconds": 484.12,
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v6/yaqeen-qisas-salih-05.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-salih-06.m4a",
+          "bytes": 184387,
+          "sha256": "3766bd2479020c10669d7b6d67f48c79c30f1bb387597f2d716033b57f664381",
+          "duration_seconds": 44.04,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v6/yaqeen-qisas-salih-06.m4a"
         }
       ],
-      "total_duration_seconds": 0,
-      "total_bytes": 0,
-      "duration_seconds_published": 2714.84
+      "total_duration_seconds": 2758.88,
+      "total_bytes": 11479670,
+      "duration_seconds_published": 2758.88,
+      "part_count": 6,
+      "parts": 6
     },
     {
       "slug": "alyasa",
