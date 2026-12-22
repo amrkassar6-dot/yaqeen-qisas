@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T23:11:05+03:00",
+  "updated": "2026-12-22T23:14:50+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -675,7 +675,7 @@
       "title": "يوسف عليه السلام",
       "position": 11,
       "tag": "v12",
-      "complete": false,
+      "complete": true,
       "assets": [
         {
           "file": "yaqeen-qisas-yusuf-01.m4a",
@@ -776,9 +776,9 @@
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v12/yaqeen-qisas-yusuf-14.m4a"
         }
       ],
-      "parts": 0,
-      "total_duration_seconds": 0,
-      "total_bytes": 0,
+      "parts": 14,
+      "total_duration_seconds": 6737.12,
+      "total_bytes": 28023292,
       "duration_seconds_published": 6737.12
     },
     {
@@ -1148,6 +1148,26 @@
       "duration_seconds_published": 24875.24
     },
     {
+      "slug": "yusha",
+      "title": "يوشع عليه السلام",
+      "position": 17,
+      "tag": "v18",
+      "complete": false,
+      "parts": 1,
+      "total_duration_seconds": 690.48,
+      "total_bytes": 2873619,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-yusha-01.m4a",
+          "bytes": 2873619,
+          "sha256": "1000dcfe4462a1238303f0915e9863a245d333960caf27c5761184fbfa2e7529",
+          "duration_seconds": 690.48,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v18/yaqeen-qisas-yusha-01.m4a"
+        }
+      ],
+      "duration_seconds_published": 690.48
+    },
+    {
       "slug": "alyasa",
       "title": "اليسع عليه السلام",
       "position": 20,
@@ -1158,9 +1178,14 @@
           "file": "yaqeen-qisas-alyasa.m4a",
           "bytes": 1043648,
           "sha256": "4c9758f3085085f4f34c58ed033a2bccd3d84b7a2291314e415ac564c70d8579",
-          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v1/yaqeen-qisas-alyasa.m4a"
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v1/yaqeen-qisas-alyasa.m4a",
+          "duration_seconds": 250.48
         }
-      ]
+      ],
+      "parts": 1,
+      "total_bytes": 1043648,
+      "total_duration_seconds": 250.48,
+      "complete": true
     }
   ]
 }
