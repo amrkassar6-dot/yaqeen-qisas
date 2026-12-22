@@ -21,6 +21,7 @@
 | v9 | شعيب عليه السلام (٤ أجزاء) | `yaqeen-qisas-shuayb-01.m4a` … `yaqeen-qisas-shuayb-04.m4a` | ٣٦:٢٩ |
 | v10 | إسماعيل عليه السلام (جزآن) | `yaqeen-qisas-ismail-01.m4a` … `yaqeen-qisas-ismail-02.m4a` | ٩:٢٣ |
 | v11 | إسحاق عليه السلام (٣ أجزاء) | `yaqeen-qisas-ishaq-01.m4a` … `yaqeen-qisas-ishaq-03.m4a` | ١٧:٥٦ |
+| v12 | يوسف عليه السلام (١٤ جزءًا) | `yaqeen-qisas-yusuf-01.m4a` … `yaqeen-qisas-yusuf-14.m4a` | ١:٥٢:١٧ |
 
 كل فصل يُنشر كإصدار مستقل (v2، v3، …).
 

@@ -129,3 +129,27 @@ The download must return 200 with the exact byte size, with no cookies and no to
 | `yaqeen-qisas-ishaq-01.m4a` | 2,105,150 | 505.72 | `a41ac848c90e0b35ab4f36cb2e65e79bef64cd1632ad3773e71cf5c526ccf357` |
 | `yaqeen-qisas-ishaq-02.m4a` | 1,974,985 | 473.88 | `465a5e685feef1a9bb970387cfadb8950d1014342b3871c64852961514edb616` |
 | `yaqeen-qisas-ishaq-03.m4a` | 403,944 | 96.88 | `42a6a12aa9b0fb4708a474815a14add8e874b35afd29215ffd57b6eb7491f7b9` |
+| v12 | يوسف عليه السلام | 11 | `yaqeen-qisas-yusuf-01.m4a` … `-14.m4a` (14 parts) | 1:52:17 |
+
+### v12 يوسف — the 14 assets as published
+
+| File | Bytes | Seconds | sha256 |
+| --- | --- | --- | --- |
+| `yaqeen-qisas-yusuf-01.m4a` | 1,685,027 | 404.64 | `a4834627dbf8207d928d0180b66c137a5404f01143e025a55220c361924822bd` |
+| `yaqeen-qisas-yusuf-02.m4a` | 2,072,653 | 497.88 | `9e85f863811b29bc612e11be17861a1c4a94672a94ee3b72ba5e4c34eb42b488` |
+| `yaqeen-qisas-yusuf-03.m4a` | 2,305,024 | 553.60 | `3b9416df2101ec1923612bd8477aa3c34c5f7a84d2704fc2d8d9ee4d86cdb6d3` |
+| `yaqeen-qisas-yusuf-04.m4a` | 2,024,570 | 486.68 | `72deea45a66efc0b15fb3a6a1abe99a6961bbaf83ba53d10ec2e67c3d8584d4d` |
+| `yaqeen-qisas-yusuf-05.m4a` | 1,898,425 | 456.44 | `c334d3d6e2710c6d773d80c5b8057d6b5f6c6e9f8c82476bd5259d9648863634` |
+| `yaqeen-qisas-yusuf-06.m4a` | 2,158,694 | 518.72 | `ddcf90ca8a4488a39ea9d702a47b6bd54895c17359e74a149fa395669099cad6` |
+| `yaqeen-qisas-yusuf-07.m4a` | 2,073,353 | 498.32 | `80d1a747e76c9c862bbccf6f64b99db3f7d52e70bfe980d3c8d149198fab5707` |
+| `yaqeen-qisas-yusuf-08.m4a` | 1,980,371 | 476.56 | `3daf223db0d7d79413fae5ff16e7f0c788c429f67d7d9e04d91d0100318df453` |
+| `yaqeen-qisas-yusuf-09.m4a` | 2,211,271 | 531.88 | `b1530dd81834a01eec025b30bab94b5db0a6ddcc6bb066e7a9912f75f98c2111` |
+| `yaqeen-qisas-yusuf-10.m4a` | 2,128,068 | 512.56 | `3ea57be37614d18076b0c263332914b1c5a6b3403b3ca1b12c76d810328eb7f6` |
+| `yaqeen-qisas-yusuf-11.m4a` | 2,123,933 | 510.60 | `8a9d66007dfc05667f02d4ca4138f2903f2472e55e0f72939c03dc2dd08fd4be` |
+| `yaqeen-qisas-yusuf-12.m4a` | 2,124,087 | 511.12 | `49b4a4f2a06250931a17ed8415497333340a826ff9003058f00860617bb11be8` |
+| `yaqeen-qisas-yusuf-13.m4a` | 1,962,861 | 471.76 | `c9cbe4a71af3f9c00a5db68b5e136b1ddb0fad80b7c2068b0ef1ee655601681e` |
+| `yaqeen-qisas-yusuf-14.m4a` | 1,274,955 | 306.36 | `1eae10cfa2d4f04742b20777f7f7769ac1d8affd448c52db9cc5ea74a3d2360e` |
+
+Part 11 was re-narrated and replaced in place on 2026-12-22: the first clip had dropped the opening of source part 041 (the quoted verse «أبى في القدوم عليه أو يحكم الله لي»). The corrected clip was spliced onto the rest of the part, the old asset was deleted from the release, and the manifest bytes/sha256 were updated, so the release carries one copy only.
+Split note: source file 049 opened on a bare quotation mark; it was split after the closing quote at character 58 and merged, so the verse survived.
+Total: 14 assets, 6,737.12 s (1:52:17), 28,023,292 bytes.
