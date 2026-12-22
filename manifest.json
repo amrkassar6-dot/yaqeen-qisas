@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T18:58:00+03:00",
+  "updated": "2026-12-22T18:59:42+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -359,6 +359,26 @@
       "duration_seconds_published": 2758.88,
       "part_count": 6,
       "parts": 6
+    },
+    {
+      "slug": "ibrahim",
+      "title": "إبراهيم عليه السلام",
+      "position": 6,
+      "tag": "v7",
+      "complete": false,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-ibrahim-01.m4a",
+          "bytes": 2179839,
+          "sha256": "46de470b7e3a2dab50919cd5841026a8fbc18893e526f91e94567f5bc73a2976",
+          "duration_seconds": 523.56,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v7/yaqeen-qisas-ibrahim-01.m4a"
+        }
+      ],
+      "parts": 0,
+      "total_duration_seconds": 0,
+      "total_bytes": 0,
+      "duration_seconds_published": 523.56
     },
     {
       "slug": "alyasa",
