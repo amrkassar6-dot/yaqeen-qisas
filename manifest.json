@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "updated": "2026-12-22T17:58:00+03:00",
+  "book": {
+    "title": "قصص الأنبياء",
+    "author": "ابن كثير",
+    "edition": "تحقيق د. مصطفى عبد الواحد، دار التأليف، القاهرة، ط١، ١٣٨٨هـ/١٩٦٨م",
+    "source": "https://shamela.ws/book/932",
+    "chapters_total": 28
+  },
+  "format": {
+    "container": "m4a",
+    "codec": "aac",
+    "channels": 1,
+    "sample_rate": 24000,
+    "bitrate_kbps": 32,
+    "faststart": true
+  },
+  "chapters": [
+    {
+      "slug": "alyasa",
+      "title": "اليسع عليه السلام",
+      "position": 20,
+      "tag": "v1",
+      "duration_seconds": 250.48,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-alyasa.m4a",
+          "bytes": 1043648,
+          "sha256": "4c9758f3085085f4f34c58ed033a2bccd3d84b7a2291314e415ac564c70d8579",
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v1/yaqeen-qisas-alyasa.m4a"
+        }
+      ]
+    }
+  ]
+}
