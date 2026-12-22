@@ -112,3 +112,11 @@ The download must return 200 with the exact byte size, with no cookies and no to
 | `yaqeen-qisas-shuayb-02.m4a` | 1,892,756 | 454.96 | `37212fe545187f7bc0138c413b9b033cd24f3e9093ff2048fb21038100652f71` |
 | `yaqeen-qisas-shuayb-03.m4a` | 2,096,719 | 503.76 | `465f172d5949bfa4309618f11e132718869ddf8f9c52a16f3ecc9dd7518729a1` |
 | `yaqeen-qisas-shuayb-04.m4a` | 2,802,203 | 673.88 | `3e2618d2489a698b273a3cfcaa2afbcd92b03a667e1b7c2a5b7c29e7c4981830` |
+| v10 | إسماعيل عليه السلام | 9 | `yaqeen-qisas-ismail-01.m4a` … `-02.m4a` (2 parts) | 9:23 |
+
+### v10 إسماعيل — the 2 assets as published
+
+| File | Bytes | Seconds | sha256 |
+| --- | --- | --- | --- |
+| `yaqeen-qisas-ismail-01.m4a` | 2,002,748 | 480.92 | `bdcd4a556d03421a27c748f8cf5b2472a7087537e31bc44fc63de82c10766009` |
+| `yaqeen-qisas-ismail-02.m4a` | 344,735 | 82.48 | `a4e5d4c96b14e8f21909a4d2be7e64070dab2a8c2e36f981b064ee237b0ccd08` |
