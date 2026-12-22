@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T00:52:25+03:00",
+  "updated": "2026-12-23T00:55:17+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -1480,12 +1480,19 @@
           "sha256": "8f762025a21ebc85d701c7194e75057e0cda43aabab57b236e7c6469a4d7e691",
           "duration_seconds": 662.0,
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v27/yaqeen-qisas-zakariya-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-zakariya-02.m4a",
+          "bytes": 2903345,
+          "sha256": "ab8009ec28d2cfa67ced83c7654db9a42637887d2aeb38d3ef8686c1cf34b319",
+          "duration_seconds": 696.8,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v27/yaqeen-qisas-zakariya-02.m4a"
         }
       ],
-      "parts": 1,
-      "total_duration_seconds": 662.0,
-      "total_bytes": 2752202,
-      "duration_seconds_published": 662.0
+      "parts": 2,
+      "total_duration_seconds": 1358.8,
+      "total_bytes": 5655547,
+      "duration_seconds_published": 1358.8
     },
     {
       "slug": "alyasa",
