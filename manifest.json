@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:29:09+03:00",
+  "updated": "2026-12-22T21:31:20+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -854,6 +854,26 @@
         }
       ],
       "duration_seconds_published": 1280.68
+    },
+    {
+      "slug": "yunus",
+      "title": "يونس عليه السلام",
+      "position": 15,
+      "tag": "v16",
+      "complete": false,
+      "parts": 0,
+      "total_duration_seconds": 0,
+      "total_bytes": 0,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-yunus-01.m4a",
+          "bytes": 2038624,
+          "sha256": "a73186328f47d396b93e68c0a5d8ff0d17f5efcf62d4ee82ba558bbcffc65bc4",
+          "duration_seconds": 490.48,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v16/yaqeen-qisas-yunus-01.m4a"
+        }
+      ],
+      "duration_seconds_published": 490.48
     },
     {
       "slug": "alyasa",
