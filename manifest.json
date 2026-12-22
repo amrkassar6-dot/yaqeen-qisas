@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T23:29:07+03:00",
+  "updated": "2026-12-22T23:31:44+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -1201,12 +1201,19 @@
           "sha256": "f981d576045e72085466be3a51efc263df86f36edf40035f995c00b89449deaa",
           "duration_seconds": 701.88,
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v19/yaqeen-qisas-khidr-02.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-khidr-03.m4a",
+          "bytes": 2812524,
+          "sha256": "57b9acc8f7ea9043109e70c2bc43369246f3d8a4b5c9cbe2314a4302d5263d68",
+          "duration_seconds": 675.72,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v19/yaqeen-qisas-khidr-03.m4a"
         }
       ],
-      "parts": 2,
-      "total_duration_seconds": 1399.72,
-      "total_bytes": 5824564,
-      "duration_seconds_published": 1399.72
+      "parts": 3,
+      "total_duration_seconds": 2075.44,
+      "total_bytes": 8637088,
+      "duration_seconds_published": 2075.44
     },
     {
       "slug": "alyasa",
