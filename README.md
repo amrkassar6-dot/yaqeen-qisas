@@ -31,6 +31,7 @@
 | v19 | الخضر وإلياس عليهما السلام (٦ أجزاء) | `yaqeen-qisas-khidr-01.m4a` … `yaqeen-qisas-khidr-06.m4a` | ١:٠٨:٠٤ |
 | v20 | حزقيل عليه السلام | `yaqeen-qisas-hizqil-01.m4a` | ٩:٠٤ |
 | v21 | شمويل عليه السلام (جزآن) | `yaqeen-qisas-shamwil-01.m4a` … `yaqeen-qisas-shamwil-02.m4a` | ٢٠:٢٧ |
+| v22 | داود عليه السلام (٤ أجزاء) | `yaqeen-qisas-dawud-01.m4a` … `yaqeen-qisas-dawud-04.m4a` | ٣٩:٤٠ |
 
 كل فصل يُنشر كإصدار مستقل (v2، v3، …).
 

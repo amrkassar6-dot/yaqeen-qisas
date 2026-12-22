@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T00:00:43+03:00",
+  "updated": "2026-12-23T00:03:13+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -1288,7 +1288,7 @@
       "title": "داود عليه السلام",
       "position": 22,
       "tag": "v22",
-      "complete": false,
+      "complete": true,
       "assets": [
         {
           "file": "yaqeen-qisas-dawud-01.m4a",
@@ -1310,12 +1310,19 @@
           "sha256": "74172ee70637fb2ad17da35ca633b9e1f193db89829556dcb51629a3d9db9adb",
           "duration_seconds": 701.96,
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v22/yaqeen-qisas-dawud-03.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-dawud-04.m4a",
+          "bytes": 1225420,
+          "sha256": "0c6a5d31d698139dee0ab0b51f9a885ebe3903ff54b1465921554e9e2f010824",
+          "duration_seconds": 294.32,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v22/yaqeen-qisas-dawud-04.m4a"
         }
       ],
-      "parts": 3,
-      "total_duration_seconds": 2086.0,
-      "total_bytes": 8681712,
-      "duration_seconds_published": 2086.0
+      "parts": 4,
+      "total_duration_seconds": 2380.32,
+      "total_bytes": 9907132,
+      "duration_seconds_published": 2380.32
     },
     {
       "slug": "alyasa",

@@ -204,6 +204,7 @@ Total: 4 assets, 1654.64 s (27:34), 6,887,007 bytes.
 | v19 | الخضر وإلياس عليهما السلام | 18 | `yaqeen-qisas-khidr-01.m4a` … `-06.m4a` (6 parts) | 1:08:04 |
 | v20 | حزقيل عليه السلام | 19 | `yaqeen-qisas-hizqil-01.m4a` (1 part) | 9:04 |
 | v21 | شمويل عليه السلام | 21 | `yaqeen-qisas-shamwil-01.m4a` … `-02.m4a` (2 parts) | 20:27 |
+| v22 | داود عليه السلام | 22 | `yaqeen-qisas-dawud-01.m4a` … `-04.m4a` (4 parts) | 39:40 |
 
 ### v17 موسى — the 34 assets as published
 
@@ -297,3 +298,16 @@ Total: 1 asset, 544.64 s (9:04), 2,265,676 bytes.
 Split note: 004 opened on a straight quotation mark and was rendered in two pieces, the verse to its closing quote at character 80 of the file and the commentary after it. No other clip began on a quotation mark. This chapter quotes with straight ASCII marks throughout, and several clips inherit an open mark from the clip before (005 from 004, 008 from 007); those read straight through with nothing inserted.
 Name note: the source prints «شمويل», and the render pronounces it «شموئيل» with a hamza, a recognised spelling of the same name. Left as rendered rather than forced to the printed form.
 Total: 2 assets, 1227.24 s (20:27), 5,099,595 bytes.
+
+### v22 داود — the 4 assets as published
+
+| File | Bytes | Seconds | sha256 |
+| --- | --- | --- | --- |
+| `yaqeen-qisas-dawud-01.m4a` | 2,923,821 | 702.80 | `a7c18f9df072b68fa158dbe2e28ce299337f23252d91f76a12002b38ea4922bd` |
+| `yaqeen-qisas-dawud-02.m4a` | 2,835,788 | 681.24 | `34889d07d45798816fa378335eca6d1ab3852f87c02717ca05a062229e9c563e` |
+| `yaqeen-qisas-dawud-03.m4a` | 2,922,103 | 701.96 | `74172ee70637fb2ad17da35ca633b9e1f193db89829556dcb51629a3d9db9adb` |
+| `yaqeen-qisas-dawud-04.m4a` | 1,225,420 | 294.32 | `0c6a5d31d698139dee0ab0b51f9a885ebe3903ff54b1465921554e9e2f010824` |
+
+Split notes: none. No clip in the chapter opens on a quotation mark, so nothing needed a boundary call; several clips begin inside a quotation inherited from the clip before (009, 013, 016) and close it a few words in.
+Dividers: the chapter carries exactly two `* * *` lines, one in source part 1 and one in part 2, landing in clips 002 and 006. Both were stripped before rendering and the narration runs continuously across them. No other clip in the chapter has one.
+Total: 4 assets, 2380.32 s (39:40), 9,907,132 bytes.
