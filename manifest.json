@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:31:35+03:00",
+  "updated": "2026-12-22T20:33:56+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -704,12 +704,19 @@
           "sha256": "72deea45a66efc0b15fb3a6a1abe99a6961bbaf83ba53d10ec2e67c3d8584d4d",
           "duration_seconds": 486.68,
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v12/yaqeen-qisas-yusuf-04.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-yusuf-05.m4a",
+          "bytes": 1898425,
+          "sha256": "c334d3d6e2710c6d773d80c5b8057d6b5f6c6e9f8c82476bd5259d9648863634",
+          "duration_seconds": 456.44,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v12/yaqeen-qisas-yusuf-05.m4a"
         }
       ],
       "parts": 0,
       "total_duration_seconds": 0,
       "total_bytes": 0,
-      "duration_seconds_published": 1942.8
+      "duration_seconds_published": 2399.24
     },
     {
       "slug": "alyasa",
