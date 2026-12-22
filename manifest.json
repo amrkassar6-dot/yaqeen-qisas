@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:22:31+03:00",
+  "updated": "2026-12-22T20:24:31+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -669,6 +669,26 @@
       "total_duration_seconds": 1076.48,
       "total_bytes": 4484079,
       "duration_seconds_published": 1076.48
+    },
+    {
+      "slug": "yusuf",
+      "title": "يوسف عليه السلام",
+      "position": 11,
+      "tag": "v12",
+      "complete": false,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-yusuf-01.m4a",
+          "bytes": 1685027,
+          "sha256": "a4834627dbf8207d928d0180b66c137a5404f01143e025a55220c361924822bd",
+          "duration_seconds": 404.64,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v12/yaqeen-qisas-yusuf-01.m4a"
+        }
+      ],
+      "parts": 0,
+      "total_duration_seconds": 0,
+      "total_bytes": 0,
+      "duration_seconds_published": 404.64
     },
     {
       "slug": "alyasa",
