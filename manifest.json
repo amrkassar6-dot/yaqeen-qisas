@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T19:23:22+03:00",
+  "updated": "2026-12-22T19:25:24+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -436,12 +436,19 @@
           "sha256": "7047982c663286f1cf0349ec3af94200b6324f8e2e11fbdb1a6a23a1a4ac9fb2",
           "duration_seconds": 505.6,
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v7/yaqeen-qisas-ibrahim-10.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ibrahim-11.m4a",
+          "bytes": 2186429,
+          "sha256": "42f250c4a49825a7de6399c57c46e395df25dd35cb65207dc337a8cfddd5dc1d",
+          "duration_seconds": 525.28,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v7/yaqeen-qisas-ibrahim-11.m4a"
         }
       ],
       "parts": 0,
       "total_duration_seconds": 0,
       "total_bytes": 0,
-      "duration_seconds_published": 4992.64
+      "duration_seconds_published": 5517.92
     },
     {
       "slug": "alyasa",
