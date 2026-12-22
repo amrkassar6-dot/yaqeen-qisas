@@ -164,3 +164,13 @@ Total: 14 assets, 6,737.12 s (1:52:17), 28,023,292 bytes.
 
 Split note: source file 001 opened on the 16-character heading «أيوب عليه السلام»; the heading was joined to the first paragraph and narrated as one short opening segment (98 chars), so it survived.
 Total: 2 assets, 1231.64 s (20:31), 5,122,523 bytes.
+| v14 | ذو الكفل | 13 | `yaqeen-qisas-dhulkifl-01.m4a` (1 part) | 8:29 |
+
+### v14 ذو الكفل — the 1 asset as published
+
+| File | Bytes | Seconds | sha256 |
+| --- | --- | --- | --- |
+| `yaqeen-qisas-dhulkifl-01.m4a` | 2,116,752 | 509.20 | `cc9083b7944c601a3096a50a367be0655b44557621448eb0f60b29574276c313` |
+
+Split note: source file 001 opened on the 8-character heading «ذو الكفل»; joined to the first paragraph and narrated as one opening segment (77 chars).
+Total: 1 asset, 509.20 s (8:29), 2,116,752 bytes.

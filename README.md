@@ -23,6 +23,7 @@
 | v11 | إسحاق عليه السلام (٣ أجزاء) | `yaqeen-qisas-ishaq-01.m4a` … `yaqeen-qisas-ishaq-03.m4a` | ١٧:٥٦ |
 | v12 | يوسف عليه السلام (١٤ جزءًا) | `yaqeen-qisas-yusuf-01.m4a` … `yaqeen-qisas-yusuf-14.m4a` | ١:٥٢:١٧ |
 | v13 | أيوب عليه السلام (جزآن) | `yaqeen-qisas-ayyub-01.m4a` … `yaqeen-qisas-ayyub-02.m4a` | ٢٠:٣١ |
+| v14 | ذو الكفل | `yaqeen-qisas-dhulkifl-01.m4a` | ٨:٢٩ |
 
 كل فصل يُنشر كإصدار مستقل (v2، v3، …).
 

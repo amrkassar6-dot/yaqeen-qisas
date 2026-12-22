@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:17:41+03:00",
+  "updated": "2026-12-22T21:21:31+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -807,6 +807,26 @@
         }
       ],
       "duration_seconds_published": 1231.64
+    },
+    {
+      "slug": "dhulkifl",
+      "title": "ذو الكفل",
+      "position": 13,
+      "tag": "v14",
+      "complete": true,
+      "parts": 1,
+      "total_duration_seconds": 509.2,
+      "total_bytes": 2116752,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-dhulkifl-01.m4a",
+          "bytes": 2116752,
+          "sha256": "cc9083b7944c601a3096a50a367be0655b44557621448eb0f60b29574276c313",
+          "duration_seconds": 509.2,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v14/yaqeen-qisas-dhulkifl-01.m4a"
+        }
+      ],
+      "duration_seconds_published": 509.2
     },
     {
       "slug": "alyasa",
