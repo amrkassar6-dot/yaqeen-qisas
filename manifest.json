@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T18:13:16+03:00",
+  "updated": "2026-12-22T18:14:19+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -23,7 +23,7 @@
       "position": 1,
       "tag": "v2",
       "complete": false,
-      "duration_seconds_published": 7152.08,
+      "duration_seconds_published": 7665.24,
       "assets": [
         {
           "file": "yaqeen-qisas-adam-01.m4a",
@@ -108,6 +108,13 @@
           "sha256": "1d660f2c4dbaf2234446e357f4ea49e86dca7b6dcf82050dbcce43b4c4acc273",
           "duration_seconds": 474.64,
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v2/yaqeen-qisas-adam-12.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-adam-13.m4a",
+          "bytes": 2134635,
+          "sha256": "832027ecda00375be1e9f13d984b294c59c2c8bb77eb494a6f0ba1da33698ed9",
+          "duration_seconds": 513.16,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v2/yaqeen-qisas-adam-13.m4a"
         }
       ]
     },
