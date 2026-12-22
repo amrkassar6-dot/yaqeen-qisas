@@ -12,6 +12,7 @@
 | --- | --- | --- | --- |
 | v1 | اليسع عليه السلام | `yaqeen-qisas-alyasa.m4a` | ٤:١٠ |
 | v2 | آدم عليه السلام (١٦ جزءًا) | `yaqeen-qisas-adam-01.m4a` … `yaqeen-qisas-adam-16.m4a` | ٢:٢٩ |
+| v3 | إدريس عليه السلام | `yaqeen-qisas-idris.m4a` | ٥:٥٢ |
 
 كل فصل يُنشر كإصدار مستقل (v2، v3، …).
 
