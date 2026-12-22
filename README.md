@@ -20,6 +20,7 @@
 | v8 | لوط عليه السلام (٥ أجزاء) | `yaqeen-qisas-lut-01.m4a` … `yaqeen-qisas-lut-05.m4a` | ٣٩:٥١ |
 | v9 | شعيب عليه السلام (٤ أجزاء) | `yaqeen-qisas-shuayb-01.m4a` … `yaqeen-qisas-shuayb-04.m4a` | ٣٦:٢٩ |
 | v10 | إسماعيل عليه السلام (جزآن) | `yaqeen-qisas-ismail-01.m4a` … `yaqeen-qisas-ismail-02.m4a` | ٩:٢٣ |
+| v11 | إسحاق عليه السلام (٣ أجزاء) | `yaqeen-qisas-ishaq-01.m4a` … `yaqeen-qisas-ishaq-03.m4a` | ١٧:٥٦ |
 
 كل فصل يُنشر كإصدار مستقل (v2، v3، …).
 
