@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T23:57:50+03:00",
+  "updated": "2026-12-23T00:00:43+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -1303,12 +1303,19 @@
           "sha256": "34889d07d45798816fa378335eca6d1ab3852f87c02717ca05a062229e9c563e",
           "duration_seconds": 681.24,
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v22/yaqeen-qisas-dawud-02.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-dawud-03.m4a",
+          "bytes": 2922103,
+          "sha256": "74172ee70637fb2ad17da35ca633b9e1f193db89829556dcb51629a3d9db9adb",
+          "duration_seconds": 701.96,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v22/yaqeen-qisas-dawud-03.m4a"
         }
       ],
-      "parts": 2,
-      "total_duration_seconds": 1384.04,
-      "total_bytes": 5759609,
-      "duration_seconds_published": 1384.04
+      "parts": 3,
+      "total_duration_seconds": 2086.0,
+      "total_bytes": 8681712,
+      "duration_seconds_published": 2086.0
     },
     {
       "slug": "alyasa",
