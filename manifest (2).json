@@ -1,0 +1,1552 @@
+{
+  "schema": 1,
+  "updated": "2026-12-23T01:04:34+03:00",
+  "book": {
+    "title": "قصص الأنبياء",
+    "author": "ابن كثير",
+    "edition": "تحقيق د. مصطفى عبد الواحد، دار التأليف، القاهرة، ط١، ١٣٨٨هـ/١٩٦٨م",
+    "source": "https://shamela.ws/book/932",
+    "chapters_total": 28
+  },
+  "format": {
+    "container": "m4a",
+    "codec": "aac",
+    "channels": 1,
+    "sample_rate": 24000,
+    "bitrate_kbps": 32,
+    "faststart": true
+  },
+  "chapters": [
+    {
+      "slug": "adam",
+      "title": "آدم عليه السلام",
+      "position": 1,
+      "tag": "v2",
+      "complete": true,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-adam-01.m4a",
+          "bytes": 6579272,
+          "sha256": "e4e584dea96c6de3dd30b0e856d152bb44b002a18a5e8abcc29876c1ff20ef9e",
+          "duration_seconds": 1583.16,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v2/yaqeen-qisas-adam-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-adam-02.m4a",
+          "bytes": 2239332,
+          "sha256": "fe111a29bf205ea69a5294a577f5d425a52881ea76da42e07394908d25da1a60",
+          "duration_seconds": 538.2,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v2/yaqeen-qisas-adam-02.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-adam-03.m4a",
+          "bytes": 2035226,
+          "sha256": "c66ee7871c9c9bc12d59489266948b1fbacd8a16204e0cf0c7af0f500bdecf77",
+          "duration_seconds": 489.08,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v2/yaqeen-qisas-adam-03.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-adam-04.m4a",
+          "bytes": 2050637,
+          "sha256": "5c8d8656e29ab2ce01e75664e0909db78371856e6c5b1fbe650bb0c1ba65e0f6",
+          "duration_seconds": 492.4,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v2/yaqeen-qisas-adam-04.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-adam-05.m4a",
+          "bytes": 2120955,
+          "sha256": "7ddbda7f534d074c227838c69d329dd28b66cd91fbad25d16f198b6e57e0cc8f",
+          "duration_seconds": 509.76,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v2/yaqeen-qisas-adam-05.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-adam-06.m4a",
+          "bytes": 2194488,
+          "sha256": "1101d8e10e8ef92c7435e3cfc8b3d6d481770f9fa7d74350afb5911d4949c5d3",
+          "duration_seconds": 527.28,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v2/yaqeen-qisas-adam-06.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-adam-07.m4a",
+          "bytes": 2103921,
+          "sha256": "2cf5e14ab9412056bb73ead158eb1d2ce4d1e21e5f72eec993ca3c2700acc90e",
+          "duration_seconds": 506.08,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v2/yaqeen-qisas-adam-07.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-adam-08.m4a",
+          "bytes": 1983517,
+          "sha256": "ee57f67beb14fac5c062ea07e26c37eed59a93f70b924f9caf8c961e071da15e",
+          "duration_seconds": 476.0,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v2/yaqeen-qisas-adam-08.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-adam-09.m4a",
+          "bytes": 2253368,
+          "sha256": "b14a9b88d58e9d3a1e9ddcb6f56f57cd1e7401d302cfbf49145bcf90fd2eb67d",
+          "duration_seconds": 542.12,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v2/yaqeen-qisas-adam-09.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-adam-10.m4a",
+          "bytes": 2119673,
+          "sha256": "42450c115dff2dcd568957e2c4e82c6d5c26eac90772a97afad0d4faf3a4c79c",
+          "duration_seconds": 509.12,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v2/yaqeen-qisas-adam-10.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-adam-11.m4a",
+          "bytes": 2097374,
+          "sha256": "ac041d955f8feed20d74f3ee219b2b7d2f928655bd1d14a08f75b592f2380e6f",
+          "duration_seconds": 504.24,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v2/yaqeen-qisas-adam-11.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-adam-12.m4a",
+          "bytes": 1974422,
+          "sha256": "1d660f2c4dbaf2234446e357f4ea49e86dca7b6dcf82050dbcce43b4c4acc273",
+          "duration_seconds": 474.64,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v2/yaqeen-qisas-adam-12.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-adam-13.m4a",
+          "bytes": 2134635,
+          "sha256": "832027ecda00375be1e9f13d984b294c59c2c8bb77eb494a6f0ba1da33698ed9",
+          "duration_seconds": 513.16,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v2/yaqeen-qisas-adam-13.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-adam-14.m4a",
+          "bytes": 2187115,
+          "sha256": "52490543dbff3fc217ee508ca43610fd25e5a004111a70e5a84d1cf0a3006852",
+          "duration_seconds": 526.16,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v2/yaqeen-qisas-adam-14.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-adam-15.m4a",
+          "bytes": 2154667,
+          "sha256": "df662434e36daa38d89b91d702286e6ef22c76811be3119f2c930c2fe3c02fd6",
+          "duration_seconds": 517.68,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v2/yaqeen-qisas-adam-15.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-adam-16.m4a",
+          "bytes": 1049741,
+          "sha256": "816e860c931e8e02d54737a16e2ba60171b16854a05ec63a51f797dd5d3e9311",
+          "duration_seconds": 252.08,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v2/yaqeen-qisas-adam-16.m4a"
+        }
+      ],
+      "parts": 16,
+      "total_duration_seconds": 8961.16,
+      "total_bytes": 37278343
+    },
+    {
+      "slug": "idris",
+      "title": "إدريس عليه السلام",
+      "position": 2,
+      "tag": "v3",
+      "complete": true,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-idris.m4a",
+          "bytes": 1464019,
+          "sha256": "b5487a93a0a4284a958870aba6bd18d517911fbd05614d8fe603890100a6e5d8",
+          "duration_seconds": 352.08,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v3/yaqeen-qisas-idris.m4a"
+        }
+      ],
+      "duration_seconds_published": 352.08,
+      "parts": 1,
+      "total_duration_seconds": 352.08,
+      "total_bytes": 1464019
+    },
+    {
+      "slug": "nuh",
+      "title": "نوح عليه السلام",
+      "position": 3,
+      "tag": "v4",
+      "complete": true,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-nuh-01.m4a",
+          "bytes": 2349644,
+          "sha256": "d9245ff69ad9b46534b4e616307c02c8d12cb464b9a254565d532795845ef31e",
+          "duration_seconds": 565.0,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v4/yaqeen-qisas-nuh-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-nuh-02.m4a",
+          "bytes": 2575005,
+          "sha256": "b5b250ffc086255685f39044387b07940dfe46fc74da0b8999032537b86a6fa8",
+          "duration_seconds": 621.36,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v4/yaqeen-qisas-nuh-02.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-nuh-03.m4a",
+          "bytes": 2410113,
+          "sha256": "fac6dc18f733d0a5eacf05e46323cf0178e14e65f83ce6346b162404ab6f3c79",
+          "duration_seconds": 579.84,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v4/yaqeen-qisas-nuh-03.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-nuh-04.m4a",
+          "bytes": 2157263,
+          "sha256": "08508a49bddf2a23c88fa1cf29c35770fae6f58bee360cda9cf192223e584c08",
+          "duration_seconds": 518.16,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v4/yaqeen-qisas-nuh-04.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-nuh-05.m4a",
+          "bytes": 2113700,
+          "sha256": "aad8bbe1cea15db5a88676b1e430fe06d6dc3aae1e9ede75139b619781d15e1a",
+          "duration_seconds": 508.76,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v4/yaqeen-qisas-nuh-05.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-nuh-06.m4a",
+          "bytes": 2142640,
+          "sha256": "6b2b4aabf92fbdd29b2f48bdd3b272acfd5ae0ef05525a92c9291bcce6fc7f29",
+          "duration_seconds": 515.64,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v4/yaqeen-qisas-nuh-06.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-nuh-07.m4a",
+          "bytes": 2287866,
+          "sha256": "0d686a8e717d77eab1619c34b08f9978fe45143f7b2e665c1e3e51a269cf71fb",
+          "duration_seconds": 549.88,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v4/yaqeen-qisas-nuh-07.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-nuh-08.m4a",
+          "bytes": 2075223,
+          "sha256": "0f2101b7c151130d59b617fcfd09adef37416f10895031fab995bee64198b29a",
+          "duration_seconds": 499.24,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v4/yaqeen-qisas-nuh-08.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-nuh-09.m4a",
+          "bytes": 2088950,
+          "sha256": "1296806b64b3b3c98a7631418ddf5c8ea02f30297f43d53d68a4854d13c0b6ac",
+          "duration_seconds": 501.56,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v4/yaqeen-qisas-nuh-09.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-nuh-10.m4a",
+          "bytes": 1822488,
+          "sha256": "cb6b0077280d04f7e9f96baf1e57e4a2036930c7e391d1aa5965373aa46c3822",
+          "duration_seconds": 437.8,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v4/yaqeen-qisas-nuh-10.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-nuh-11.m4a",
+          "bytes": 1659891,
+          "sha256": "0b0639839e93a38d8dbb5ccf048600508a85cf6cae11a10bcd1d08dd9074a941",
+          "duration_seconds": 398.88,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v4/yaqeen-qisas-nuh-11.m4a"
+        }
+      ],
+      "parts": 11,
+      "total_duration_seconds": 5696.12,
+      "total_bytes": 23682783
+    },
+    {
+      "slug": "hud",
+      "title": "هود عليه السلام",
+      "position": 4,
+      "tag": "v5",
+      "complete": true,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-hud-01.m4a",
+          "bytes": 2189480,
+          "sha256": "09649d308d6fe8313a806330787508423bfc8359c3f5cad29d0613660a214ee3",
+          "duration_seconds": 526.32,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v5/yaqeen-qisas-hud-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-hud-02.m4a",
+          "bytes": 2163888,
+          "sha256": "1ed85e95a796afbb0731e934fcc4b12ca49c72a95e8d3045d5e95dd52897d22c",
+          "duration_seconds": 519.76,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v5/yaqeen-qisas-hud-02.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-hud-03.m4a",
+          "bytes": 2104776,
+          "sha256": "efee05c600f265bc278dd36d60484123ba91b0d0354a8c4f728f545879fddd4d",
+          "duration_seconds": 506.32,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v5/yaqeen-qisas-hud-03.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-hud-04.m4a",
+          "bytes": 2195414,
+          "sha256": "360db2b5914e5ed8e235b9ca7462bdb30d9654e711120a7d3ba14cc19c6c87b0",
+          "duration_seconds": 527.48,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v5/yaqeen-qisas-hud-04.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-hud-05.m4a",
+          "bytes": 2023817,
+          "sha256": "5cc3303fed0bce3be793273bd444c1a10fc6b184ca453ba0fc151be53bdec32f",
+          "duration_seconds": 486.56,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v5/yaqeen-qisas-hud-05.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-hud-06.m4a",
+          "bytes": 1943066,
+          "sha256": "c052b47539c5212c1a3e92d0c7013db44a1840d84f650913167368a0d36183f6",
+          "duration_seconds": 467.08,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v5/yaqeen-qisas-hud-06.m4a"
+        }
+      ],
+      "parts": 6,
+      "total_duration_seconds": 3033.52,
+      "total_bytes": 12620441
+    },
+    {
+      "slug": "salih",
+      "title": "صالح عليه السلام",
+      "position": 5,
+      "tag": "v6",
+      "complete": true,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-salih-01.m4a",
+          "bytes": 2370417,
+          "sha256": "6ae860a0da284981af0db98da718e5f249345518f06aab9d28df2f24790de3ac",
+          "duration_seconds": 569.68,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v6/yaqeen-qisas-salih-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-salih-02.m4a",
+          "bytes": 2280174,
+          "sha256": "b0c385e0b0c8a73dd039c786fc59742c3d94d1414ec10bf0c7846200beb28d28",
+          "duration_seconds": 548.08,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v6/yaqeen-qisas-salih-02.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-salih-03.m4a",
+          "bytes": 2115871,
+          "sha256": "f1f125f492b89fc44f9f3637d3a53adf440810b62f5f4bbf5731d3cbdd75a22f",
+          "duration_seconds": 508.48,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v6/yaqeen-qisas-salih-03.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-salih-04.m4a",
+          "bytes": 2513761,
+          "sha256": "e7fbfaab7ae8d5af78b1e49a593a78eeec20a87d4ca9800ebe3cf0e1c55556a1",
+          "duration_seconds": 604.48,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v6/yaqeen-qisas-salih-04.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-salih-05.m4a",
+          "bytes": 2015060,
+          "sha256": "48fb63c1d026de2c6169b6f17dd4b31e71b11dc492087fa18bfe086fea3adecf",
+          "duration_seconds": 484.12,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v6/yaqeen-qisas-salih-05.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-salih-06.m4a",
+          "bytes": 184387,
+          "sha256": "3766bd2479020c10669d7b6d67f48c79c30f1bb387597f2d716033b57f664381",
+          "duration_seconds": 44.04,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v6/yaqeen-qisas-salih-06.m4a"
+        }
+      ],
+      "total_duration_seconds": 2758.88,
+      "total_bytes": 11479670,
+      "duration_seconds_published": 2758.88,
+      "part_count": 6,
+      "parts": 6
+    },
+    {
+      "slug": "ibrahim",
+      "title": "إبراهيم عليه السلام",
+      "position": 6,
+      "tag": "v7",
+      "complete": true,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-ibrahim-01.m4a",
+          "bytes": 2179839,
+          "sha256": "46de470b7e3a2dab50919cd5841026a8fbc18893e526f91e94567f5bc73a2976",
+          "duration_seconds": 523.56,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v7/yaqeen-qisas-ibrahim-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ibrahim-02.m4a",
+          "bytes": 2135144,
+          "sha256": "245f82155f34497e4cd3befde447fe960f67bc9450a09145bf754a8145cf7032",
+          "duration_seconds": 512.84,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v7/yaqeen-qisas-ibrahim-02.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ibrahim-03.m4a",
+          "bytes": 2006388,
+          "sha256": "a015341a571f3a8eafb628b480f8fbe72f99dabd12e07db10c1799c5d489ba9b",
+          "duration_seconds": 483.52,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v7/yaqeen-qisas-ibrahim-03.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ibrahim-04.m4a",
+          "bytes": 2209578,
+          "sha256": "f1637f525e5d26f8d17fa97058ffb48e7116d646f59606e9636d490aabf223e6",
+          "duration_seconds": 531.08,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v7/yaqeen-qisas-ibrahim-04.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ibrahim-05.m4a",
+          "bytes": 1940567,
+          "sha256": "c33672ead3ddc9832bda3808e0b493ae7c48fd2e9628e3b11108cad6e2122b82",
+          "duration_seconds": 466.2,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v7/yaqeen-qisas-ibrahim-05.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ibrahim-06.m4a",
+          "bytes": 2025103,
+          "sha256": "938eed718a5003d4cc85d4afb984f3b2e802614bcb827468fc510c03ed7600e9",
+          "duration_seconds": 485.88,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v7/yaqeen-qisas-ibrahim-06.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ibrahim-07.m4a",
+          "bytes": 2007241,
+          "sha256": "0d7806fa7793222e797f4b3619fd276fc2037a7c5925622669728efd65b79a3e",
+          "duration_seconds": 481.32,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v7/yaqeen-qisas-ibrahim-07.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ibrahim-08.m4a",
+          "bytes": 1997021,
+          "sha256": "118594f156510cb4d92d95414ebbb3bfb0fc5ba49916044929b3e7c0315849d3",
+          "duration_seconds": 480.0,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v7/yaqeen-qisas-ibrahim-08.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ibrahim-09.m4a",
+          "bytes": 2175152,
+          "sha256": "9e4e56f2d9b96a4cad44d4c91d1a16e95cf842a4dc08d23ea8df0d28fb1b48cd",
+          "duration_seconds": 522.64,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v7/yaqeen-qisas-ibrahim-09.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ibrahim-10.m4a",
+          "bytes": 2104218,
+          "sha256": "7047982c663286f1cf0349ec3af94200b6324f8e2e11fbdb1a6a23a1a4ac9fb2",
+          "duration_seconds": 505.6,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v7/yaqeen-qisas-ibrahim-10.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ibrahim-11.m4a",
+          "bytes": 2186429,
+          "sha256": "42f250c4a49825a7de6399c57c46e395df25dd35cb65207dc337a8cfddd5dc1d",
+          "duration_seconds": 525.28,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v7/yaqeen-qisas-ibrahim-11.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ibrahim-12.m4a",
+          "bytes": 1921654,
+          "sha256": "9f4f3dad2fb002d0750c289345db9bc906352d0399ff860c39c16f919e386048",
+          "duration_seconds": 461.36,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v7/yaqeen-qisas-ibrahim-12.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ibrahim-13.m4a",
+          "bytes": 2186331,
+          "sha256": "517c1cda655095e526e925c0e38a52c0a90a0ec739c132628e8f6b3b9f5ff724",
+          "duration_seconds": 525.56,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v7/yaqeen-qisas-ibrahim-13.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ibrahim-14.m4a",
+          "bytes": 1753999,
+          "sha256": "f7d84ce43747a36b965b5b400a3a8184eec151bd243be0826776ef9ed796eebc",
+          "duration_seconds": 420.88,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v7/yaqeen-qisas-ibrahim-14.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ibrahim-15.m4a",
+          "bytes": 2029056,
+          "sha256": "f4ac13650746c2b252fe644684ce9bfed876e88080b39a95be5fde2fb55c40f5",
+          "duration_seconds": 487.72,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v7/yaqeen-qisas-ibrahim-15.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ibrahim-16.m4a",
+          "bytes": 2011812,
+          "sha256": "58bfa2f2f0411eed124805223bc34b14df6db05095d068ac3d464987976faeda",
+          "duration_seconds": 483.16,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v7/yaqeen-qisas-ibrahim-16.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ibrahim-17.m4a",
+          "bytes": 2294253,
+          "sha256": "8b666dc63ec78b88b429939827c017381310eecfc9a0b48de4682ca2cd2d2dbd",
+          "duration_seconds": 551.72,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v7/yaqeen-qisas-ibrahim-17.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ibrahim-18.m4a",
+          "bytes": 2014273,
+          "sha256": "3da0a9bf9f7950a8ae26529be5e87f5efac657639e0d6fbca854a7b108a0be68",
+          "duration_seconds": 483.96,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v7/yaqeen-qisas-ibrahim-18.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ibrahim-19.m4a",
+          "bytes": 1775663,
+          "sha256": "21da069ba7feeb4b420d2b6dd82b8122159bb8b8959115b24c782777c038d8ee",
+          "duration_seconds": 426.28,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v7/yaqeen-qisas-ibrahim-19.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ibrahim-20.m4a",
+          "bytes": 1980306,
+          "sha256": "0ca8fa3ebff0f079c41abead2fa48421be1b2f28178c757cc254f6a4d83226b6",
+          "duration_seconds": 476.0,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v7/yaqeen-qisas-ibrahim-20.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ibrahim-21.m4a",
+          "bytes": 1046667,
+          "sha256": "4649b04436136c775b12c637b4dc28e041d649e6b8e99d14b099f16e45e1a71e",
+          "duration_seconds": 251.92,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v7/yaqeen-qisas-ibrahim-21.m4a"
+        }
+      ],
+      "parts": 21,
+      "total_duration_seconds": 10086.48,
+      "total_bytes": 41980694,
+      "duration_seconds_published": 10086.48
+    },
+    {
+      "slug": "lut",
+      "title": "لوط عليه السلام",
+      "position": 7,
+      "tag": "v8",
+      "complete": true,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-lut-01.m4a",
+          "bytes": 2262998,
+          "sha256": "f88b0818d49472dce9a67bc4ba30c1f9ed20a8d80138ea5507bd962b249b0924",
+          "duration_seconds": 544.56,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v8/yaqeen-qisas-lut-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-lut-02.m4a",
+          "bytes": 2335711,
+          "sha256": "37d54a96424cdb4e45830e5d413a59767ba78fb4da108a207f3146f3c01c7996",
+          "duration_seconds": 561.36,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v8/yaqeen-qisas-lut-02.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-lut-03.m4a",
+          "bytes": 2246810,
+          "sha256": "a6f67a2a84941c7b695955001ac0a5ad731ff525cee7eb5f46ce9c228cbc8f08",
+          "duration_seconds": 540.84,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v8/yaqeen-qisas-lut-03.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-lut-04.m4a",
+          "bytes": 2060907,
+          "sha256": "02cb40b5276e68412483424d8657c521bfb315f09ee353d687f883dfbc455927",
+          "duration_seconds": 495.64,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v8/yaqeen-qisas-lut-04.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-lut-05.m4a",
+          "bytes": 1036937,
+          "sha256": "2d6aced65a68361005e9854f873d49e7569dcf768e6d1366babd92484bb99875",
+          "duration_seconds": 248.84,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v8/yaqeen-qisas-lut-05.m4a"
+        }
+      ],
+      "parts": 5,
+      "total_duration_seconds": 2391.24,
+      "total_bytes": 9943363,
+      "duration_seconds_published": 2391.24
+    },
+    {
+      "slug": "shuayb",
+      "title": "شعيب عليه السلام",
+      "position": 8,
+      "tag": "v9",
+      "complete": true,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-shuayb-01.m4a",
+          "bytes": 2312954,
+          "sha256": "642f6748b30e40915447f6c846cc68f1ee5a5b88b6cc1f684726a3528c2ff402",
+          "duration_seconds": 556.12,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v9/yaqeen-qisas-shuayb-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-shuayb-02.m4a",
+          "bytes": 1892756,
+          "sha256": "37212fe545187f7bc0138c413b9b033cd24f3e9093ff2048fb21038100652f71",
+          "duration_seconds": 454.96,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v9/yaqeen-qisas-shuayb-02.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-shuayb-03.m4a",
+          "bytes": 2096719,
+          "sha256": "465f172d5949bfa4309618f11e132718869ddf8f9c52a16f3ecc9dd7518729a1",
+          "duration_seconds": 503.76,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v9/yaqeen-qisas-shuayb-03.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-shuayb-04.m4a",
+          "bytes": 2802203,
+          "sha256": "3e2618d2489a698b273a3cfcaa2afbcd92b03a667e1b7c2a5b7c29e7c4981830",
+          "duration_seconds": 673.88,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v9/yaqeen-qisas-shuayb-04.m4a"
+        }
+      ],
+      "parts": 4,
+      "total_duration_seconds": 2188.72,
+      "total_bytes": 9104632,
+      "duration_seconds_published": 2188.72
+    },
+    {
+      "slug": "ismail",
+      "title": "إسماعيل عليه السلام",
+      "position": 9,
+      "tag": "v10",
+      "complete": true,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-ismail-01.m4a",
+          "bytes": 2002748,
+          "sha256": "bdcd4a556d03421a27c748f8cf5b2472a7087537e31bc44fc63de82c10766009",
+          "duration_seconds": 480.92,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v10/yaqeen-qisas-ismail-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ismail-02.m4a",
+          "bytes": 344735,
+          "sha256": "a4e5d4c96b14e8f21909a4d2be7e64070dab2a8c2e36f981b064ee237b0ccd08",
+          "duration_seconds": 82.48,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v10/yaqeen-qisas-ismail-02.m4a"
+        }
+      ],
+      "parts": 2,
+      "total_duration_seconds": 563.4,
+      "total_bytes": 2347483,
+      "duration_seconds_published": 563.4
+    },
+    {
+      "slug": "ishaq",
+      "title": "إسحاق عليه السلام",
+      "position": 10,
+      "tag": "v11",
+      "complete": true,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-ishaq-01.m4a",
+          "bytes": 2105150,
+          "sha256": "a41ac848c90e0b35ab4f36cb2e65e79bef64cd1632ad3773e71cf5c526ccf357",
+          "duration_seconds": 505.72,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v11/yaqeen-qisas-ishaq-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ishaq-02.m4a",
+          "bytes": 1974985,
+          "sha256": "465a5e685feef1a9bb970387cfadb8950d1014342b3871c64852961514edb616",
+          "duration_seconds": 473.88,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v11/yaqeen-qisas-ishaq-02.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ishaq-03.m4a",
+          "bytes": 403944,
+          "sha256": "42a6a12aa9b0fb4708a474815a14add8e874b35afd29215ffd57b6eb7491f7b9",
+          "duration_seconds": 96.88,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v11/yaqeen-qisas-ishaq-03.m4a"
+        }
+      ],
+      "parts": 3,
+      "total_duration_seconds": 1076.48,
+      "total_bytes": 4484079,
+      "duration_seconds_published": 1076.48
+    },
+    {
+      "slug": "yusuf",
+      "title": "يوسف عليه السلام",
+      "position": 11,
+      "tag": "v12",
+      "complete": true,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-yusuf-01.m4a",
+          "bytes": 1685027,
+          "sha256": "a4834627dbf8207d928d0180b66c137a5404f01143e025a55220c361924822bd",
+          "duration_seconds": 404.64,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v12/yaqeen-qisas-yusuf-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-yusuf-02.m4a",
+          "bytes": 2072653,
+          "sha256": "9e85f863811b29bc612e11be17861a1c4a94672a94ee3b72ba5e4c34eb42b488",
+          "duration_seconds": 497.88,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v12/yaqeen-qisas-yusuf-02.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-yusuf-03.m4a",
+          "bytes": 2305024,
+          "sha256": "3b9416df2101ec1923612bd8477aa3c34c5f7a84d2704fc2d8d9ee4d86cdb6d3",
+          "duration_seconds": 553.6,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v12/yaqeen-qisas-yusuf-03.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-yusuf-04.m4a",
+          "bytes": 2024570,
+          "sha256": "72deea45a66efc0b15fb3a6a1abe99a6961bbaf83ba53d10ec2e67c3d8584d4d",
+          "duration_seconds": 486.68,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v12/yaqeen-qisas-yusuf-04.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-yusuf-05.m4a",
+          "bytes": 1898425,
+          "sha256": "c334d3d6e2710c6d773d80c5b8057d6b5f6c6e9f8c82476bd5259d9648863634",
+          "duration_seconds": 456.44,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v12/yaqeen-qisas-yusuf-05.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-yusuf-06.m4a",
+          "bytes": 2158694,
+          "sha256": "ddcf90ca8a4488a39ea9d702a47b6bd54895c17359e74a149fa395669099cad6",
+          "duration_seconds": 518.72,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v12/yaqeen-qisas-yusuf-06.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-yusuf-07.m4a",
+          "bytes": 2073353,
+          "sha256": "80d1a747e76c9c862bbccf6f64b99db3f7d52e70bfe980d3c8d149198fab5707",
+          "duration_seconds": 498.32,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v12/yaqeen-qisas-yusuf-07.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-yusuf-08.m4a",
+          "bytes": 1980371,
+          "sha256": "3daf223db0d7d79413fae5ff16e7f0c788c429f67d7d9e04d91d0100318df453",
+          "duration_seconds": 476.56,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v12/yaqeen-qisas-yusuf-08.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-yusuf-09.m4a",
+          "bytes": 2211271,
+          "sha256": "b1530dd81834a01eec025b30bab94b5db0a6ddcc6bb066e7a9912f75f98c2111",
+          "duration_seconds": 531.88,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v12/yaqeen-qisas-yusuf-09.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-yusuf-10.m4a",
+          "bytes": 2128068,
+          "sha256": "3ea57be37614d18076b0c263332914b1c5a6b3403b3ca1b12c76d810328eb7f6",
+          "duration_seconds": 512.56,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v12/yaqeen-qisas-yusuf-10.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-yusuf-11.m4a",
+          "bytes": 2123933,
+          "sha256": "8a9d66007dfc05667f02d4ca4138f2903f2472e55e0f72939c03dc2dd08fd4be",
+          "duration_seconds": 510.6,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v12/yaqeen-qisas-yusuf-11.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-yusuf-12.m4a",
+          "bytes": 2124087,
+          "sha256": "49b4a4f2a06250931a17ed8415497333340a826ff9003058f00860617bb11be8",
+          "duration_seconds": 511.12,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v12/yaqeen-qisas-yusuf-12.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-yusuf-13.m4a",
+          "bytes": 1962861,
+          "sha256": "c9cbe4a71af3f9c00a5db68b5e136b1ddb0fad80b7c2068b0ef1ee655601681e",
+          "duration_seconds": 471.76,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v12/yaqeen-qisas-yusuf-13.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-yusuf-14.m4a",
+          "bytes": 1274955,
+          "sha256": "1eae10cfa2d4f04742b20777f7f7769ac1d8affd448c52db9cc5ea74a3d2360e",
+          "duration_seconds": 306.36,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v12/yaqeen-qisas-yusuf-14.m4a"
+        }
+      ],
+      "parts": 14,
+      "total_duration_seconds": 6737.12,
+      "total_bytes": 28023292,
+      "duration_seconds_published": 6737.12
+    },
+    {
+      "slug": "ayyub",
+      "title": "أيوب عليه السلام",
+      "position": 12,
+      "tag": "v13",
+      "complete": true,
+      "parts": 2,
+      "total_duration_seconds": 1231.64,
+      "total_bytes": 5122523,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-ayyub-01.m4a",
+          "bytes": 2169091,
+          "sha256": "da24fa05a8afea407f6a977ec673ebd67065d6491a2044523f8aab7338c71ec4",
+          "duration_seconds": 521.68,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v13/yaqeen-qisas-ayyub-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-ayyub-02.m4a",
+          "bytes": 2953432,
+          "sha256": "653cf7a353217165686b66ab20a98708317e54ed0c201d71dcfa113f23984004",
+          "duration_seconds": 709.96,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v13/yaqeen-qisas-ayyub-02.m4a"
+        }
+      ],
+      "duration_seconds_published": 1231.64
+    },
+    {
+      "slug": "dhulkifl",
+      "title": "ذو الكفل",
+      "position": 13,
+      "tag": "v14",
+      "complete": true,
+      "parts": 1,
+      "total_duration_seconds": 509.2,
+      "total_bytes": 2116752,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-dhulkifl-01.m4a",
+          "bytes": 2116752,
+          "sha256": "cc9083b7944c601a3096a50a367be0655b44557621448eb0f60b29574276c313",
+          "duration_seconds": 509.2,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v14/yaqeen-qisas-dhulkifl-01.m4a"
+        }
+      ],
+      "duration_seconds_published": 509.2
+    },
+    {
+      "slug": "umam",
+      "title": "أمم أهلكوا بعامة: أصحاب الرس وقوم يس",
+      "position": 14,
+      "tag": "v15",
+      "complete": true,
+      "parts": 2,
+      "total_duration_seconds": 1280.68,
+      "total_bytes": 5327272,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-umam-01.m4a",
+          "bytes": 2090904,
+          "sha256": "ab1ce76c7199d9e518724790a82b47dfe9381f152229f1f455008d06a63d0dbf",
+          "duration_seconds": 502.92,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v15/yaqeen-qisas-umam-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-umam-02.m4a",
+          "bytes": 3236368,
+          "sha256": "2a00ff37e0d58a6d06ff75b8b6c03c9a6ca4e8783b9e50836238a8444d1deebe",
+          "duration_seconds": 777.76,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v15/yaqeen-qisas-umam-02.m4a"
+        }
+      ],
+      "duration_seconds_published": 1280.68
+    },
+    {
+      "slug": "yunus",
+      "title": "يونس عليه السلام",
+      "position": 15,
+      "tag": "v16",
+      "complete": true,
+      "parts": 4,
+      "total_duration_seconds": 1654.64,
+      "total_bytes": 6887007,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-yunus-01.m4a",
+          "bytes": 2038624,
+          "sha256": "a73186328f47d396b93e68c0a5d8ff0d17f5efcf62d4ee82ba558bbcffc65bc4",
+          "duration_seconds": 490.48,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v16/yaqeen-qisas-yunus-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-yunus-02.m4a",
+          "bytes": 2018036,
+          "sha256": "3e400007ba71d889a3ce478462b183233fcf66473fdcb83efeae36273f31237f",
+          "duration_seconds": 484.84,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v16/yaqeen-qisas-yunus-02.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-yunus-03.m4a",
+          "bytes": 2030948,
+          "sha256": "fdf8a5ca4f728fad71eaecfb990b9d3133eef144131b569fc7dce41a532fc44c",
+          "duration_seconds": 487.8,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v16/yaqeen-qisas-yunus-03.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-yunus-04.m4a",
+          "bytes": 799399,
+          "sha256": "fc5b2015a7aee60264b9c534e8f4d8cbed9c47045e47ce743a446a8f355e7443",
+          "duration_seconds": 191.52,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v16/yaqeen-qisas-yunus-04.m4a"
+        }
+      ],
+      "duration_seconds_published": 1654.64
+    },
+    {
+      "slug": "musa",
+      "title": "موسى عليه السلام",
+      "position": 16,
+      "tag": "v17",
+      "complete": true,
+      "parts": 34,
+      "total_duration_seconds": 24875.24,
+      "total_bytes": 103476829,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-musa-01.m4a",
+          "bytes": 3097302,
+          "sha256": "8fcb82ba69435eefa8a8fed49fbdc5cf31f4a7311cb114c2175abdb5f7ca2a39",
+          "duration_seconds": 744.44,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-02.m4a",
+          "bytes": 3043892,
+          "sha256": "4456cd2fa8cb5bdd6d821466d7af2cc7791d144ffbb331d392203ef7bdc6d3ee",
+          "duration_seconds": 731.52,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-02.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-03.m4a",
+          "bytes": 3163077,
+          "sha256": "022082b30cd04cc93e071897bbc90b5c809a4ef90955eae30d8616c330fd3407",
+          "duration_seconds": 759.92,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-03.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-04.m4a",
+          "bytes": 3059653,
+          "sha256": "59381a36eb841c2a90e9ca37d0d09fa0fd2befe72807e383f136d4b7ac5cd728",
+          "duration_seconds": 734.64,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-04.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-05.m4a",
+          "bytes": 3272492,
+          "sha256": "15bae1ec502878908905f8eeea292b00b4fd48b9fbed48f5bb377679a1fa6c4a",
+          "duration_seconds": 786.16,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-05.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-06.m4a",
+          "bytes": 3072755,
+          "sha256": "7bc0a727d43e6340378795d6dc160e8883cb025ab3948bafb03e545105104f72",
+          "duration_seconds": 738.56,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-06.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-07.m4a",
+          "bytes": 3109131,
+          "sha256": "799f62a78263de944c96881c4fe780f1c4356408280146813460b75a521cfa13",
+          "duration_seconds": 747.52,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-07.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-08.m4a",
+          "bytes": 3225959,
+          "sha256": "8e42b1a376ed4f6be7955e825e102380fd1ea0de4256c8fbcab88a0f00caa5e1",
+          "duration_seconds": 775.4,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-08.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-09.m4a",
+          "bytes": 2974042,
+          "sha256": "6ad738267633c4426cacbf428e96c85962b1925118b73c4174065cf0a2235c8c",
+          "duration_seconds": 715.16,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-09.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-10.m4a",
+          "bytes": 3117572,
+          "sha256": "45c653db6d6e599b70aeaa9fb2101499711f946c35ac787923371d8192d663de",
+          "duration_seconds": 749.52,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-10.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-11.m4a",
+          "bytes": 3089357,
+          "sha256": "e5805c94b85b4baf57262c3c27804016fd1ccf55cd7f4a45bf0fcd61cfed5431",
+          "duration_seconds": 743.56,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-11.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-12.m4a",
+          "bytes": 3142099,
+          "sha256": "51fb4d74083f2393b7c4e376ebcba0f671c25de9e14f93cbc8fe232b64b2df20",
+          "duration_seconds": 756.08,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-12.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-13.m4a",
+          "bytes": 2983767,
+          "sha256": "cd9207bdfcd75ff071912b333d86001fdea0f788283e8b7ea8c2d8a375cd5e4a",
+          "duration_seconds": 717.12,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-13.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-14.m4a",
+          "bytes": 3131583,
+          "sha256": "3ba28c0229ff2f142aeba98816ffe13733e9ce93600403c4c1df30e7448a856c",
+          "duration_seconds": 752.72,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-14.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-15.m4a",
+          "bytes": 2740640,
+          "sha256": "8e2ddc0402e000b513d42d467e9492b1a7b4b7d0eee061e1be03d8343f707d7b",
+          "duration_seconds": 658.24,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-15.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-16.m4a",
+          "bytes": 3006346,
+          "sha256": "6661c0dd2f20f70546e2b6580c4050c3a2d1267ec960c930d40304469032d1f6",
+          "duration_seconds": 722.6,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-16.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-17.m4a",
+          "bytes": 3015504,
+          "sha256": "e31dd35e4d622939e984dec6bee1ebd17e112073401ad3f10ff60ce4f3a84a74",
+          "duration_seconds": 725.0,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-17.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-18.m4a",
+          "bytes": 2934629,
+          "sha256": "4ebea2e4a1990f74512f79d2d23e5234a8b86940a8cc2ffdbf07fe9571c136f1",
+          "duration_seconds": 705.6,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-18.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-19.m4a",
+          "bytes": 2980804,
+          "sha256": "51d6db8364ba2902d41c55fe2e6bd0e3c3240a781b41aa2be6207b9bda072086",
+          "duration_seconds": 717.0,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-19.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-20.m4a",
+          "bytes": 3161971,
+          "sha256": "912e06a11a3e5a8df69d2130abb4009d7eaa1fbd590c3d5a0a7577bd6519ffe1",
+          "duration_seconds": 760.56,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-20.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-21.m4a",
+          "bytes": 3139488,
+          "sha256": "834b5e34bfc137ce04fcb6d75ccdea9a9c3ae5b0ad031567b96a4dd449de9bd4",
+          "duration_seconds": 753.6,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-21.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-22.m4a",
+          "bytes": 3270092,
+          "sha256": "3d7cd07be7389757891cb89463f93e95dc66cefd9eaec30de860b9375e320f8a",
+          "duration_seconds": 785.8,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-22.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-23.m4a",
+          "bytes": 3466186,
+          "sha256": "9b3b35ddf579ca47817faffb547f17c3f6af6fa17e3b078c6bdb76c690817a54",
+          "duration_seconds": 834.08,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-23.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-24.m4a",
+          "bytes": 3054288,
+          "sha256": "92f5211330b6513f5c111db7c498604a4ea13264858dd59d7662676055e8cdb7",
+          "duration_seconds": 734.48,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-24.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-25.m4a",
+          "bytes": 3155578,
+          "sha256": "d25a2e3b722b209e48119f2b94483fb626d44b8c1ed4061fd52e522d978255bc",
+          "duration_seconds": 758.56,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-25.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-26.m4a",
+          "bytes": 3027381,
+          "sha256": "42b9a58210e6b9ebcdb06d1ad5c720a4f79094f76b7e605d4839b8a0be469780",
+          "duration_seconds": 728.72,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-26.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-27.m4a",
+          "bytes": 3106054,
+          "sha256": "38c1c485bd7850d28248e74b1317474658a6a86ab877439a5f962da59823853b",
+          "duration_seconds": 746.76,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-27.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-28.m4a",
+          "bytes": 3234857,
+          "sha256": "61549d246aa419dae17eebdc6252c42ed08a1c0ccbf869bc2b827f528585c2e1",
+          "duration_seconds": 777.64,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-28.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-29.m4a",
+          "bytes": 3121123,
+          "sha256": "7c68b881352d331af32baa491c2d1fea6aafe59ea950527a3c8b276bd565fb3b",
+          "duration_seconds": 750.16,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-29.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-30.m4a",
+          "bytes": 2599511,
+          "sha256": "fa7977caeedc96eb5f4579ae01985f6ab2905c5dc5218616315a2b7f71f9ed76",
+          "duration_seconds": 624.88,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-30.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-31.m4a",
+          "bytes": 3033000,
+          "sha256": "f0a10af7d74e46820f2ca0ae3254f5ab514b289aa2d6157561981c246c25e00c",
+          "duration_seconds": 729.48,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-31.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-32.m4a",
+          "bytes": 3082307,
+          "sha256": "3796203d34983e059fe1a734e4142dca2f82b632a54ebd93dc816a3b2be0efac",
+          "duration_seconds": 740.72,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-32.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-33.m4a",
+          "bytes": 3065248,
+          "sha256": "7f03835c321a572cbdd8e47ef7bd5b3bf1b037c7f3456e6670707dc88b216a77",
+          "duration_seconds": 736.72,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-33.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-musa-34.m4a",
+          "bytes": 1799141,
+          "sha256": "7324066cb9900fb7beaf6323140f8cbc3be19cd6f30b1f71182e7721ba4d686b",
+          "duration_seconds": 432.32,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v17/yaqeen-qisas-musa-34.m4a"
+        }
+      ],
+      "duration_seconds_published": 24875.24
+    },
+    {
+      "slug": "yusha",
+      "title": "يوشع عليه السلام",
+      "position": 17,
+      "tag": "v18",
+      "complete": true,
+      "parts": 3,
+      "total_duration_seconds": 1899.12,
+      "total_bytes": 7903705,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-yusha-01.m4a",
+          "bytes": 2873619,
+          "sha256": "1000dcfe4462a1238303f0915e9863a245d333960caf27c5761184fbfa2e7529",
+          "duration_seconds": 690.48,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v18/yaqeen-qisas-yusha-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-yusha-02.m4a",
+          "bytes": 2833293,
+          "sha256": "fc67c0d749f36e8a2b60c92841f9c16015365ec1cbb40d0a6a71a3461adb79cf",
+          "duration_seconds": 681.28,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v18/yaqeen-qisas-yusha-02.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-yusha-03.m4a",
+          "bytes": 2196793,
+          "sha256": "3a3d63456426bf31d4c4f40f5d162bf1e2a6563b538931883f48b14f1c86f4a1",
+          "duration_seconds": 527.36,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v18/yaqeen-qisas-yusha-03.m4a"
+        }
+      ],
+      "duration_seconds_published": 1899.12
+    },
+    {
+      "slug": "khidr",
+      "title": "الخضر وإلياس عليهما السلام",
+      "position": 18,
+      "tag": "v19",
+      "complete": true,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-khidr-01.m4a",
+          "bytes": 2904195,
+          "sha256": "b0c25c1ec263fabbf2e34ca55156f8f362ebc86132fca8316b603bf12964dfd6",
+          "duration_seconds": 697.84,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v19/yaqeen-qisas-khidr-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-khidr-02.m4a",
+          "bytes": 2920369,
+          "sha256": "f981d576045e72085466be3a51efc263df86f36edf40035f995c00b89449deaa",
+          "duration_seconds": 701.88,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v19/yaqeen-qisas-khidr-02.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-khidr-03.m4a",
+          "bytes": 2812524,
+          "sha256": "57b9acc8f7ea9043109e70c2bc43369246f3d8a4b5c9cbe2314a4302d5263d68",
+          "duration_seconds": 675.72,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v19/yaqeen-qisas-khidr-03.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-khidr-04.m4a",
+          "bytes": 2745223,
+          "sha256": "04bde99af4eb38686ebbfa9433188454aa158af3ed86b8769aa65346678371f7",
+          "duration_seconds": 660.12,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v19/yaqeen-qisas-khidr-04.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-khidr-05.m4a",
+          "bytes": 2777231,
+          "sha256": "f4b5d02baf45301c9edb60fd8a880b9816bc0de6b515cca77b3f0fad88ffe829",
+          "duration_seconds": 668.28,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v19/yaqeen-qisas-khidr-05.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-khidr-06.m4a",
+          "bytes": 2835162,
+          "sha256": "cb2a8630061a65b304734bf674a8816773e94b73652bb802c76ad196377f0464",
+          "duration_seconds": 681.04,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v19/yaqeen-qisas-khidr-06.m4a"
+        }
+      ],
+      "parts": 6,
+      "total_duration_seconds": 4084.88,
+      "total_bytes": 16994704,
+      "duration_seconds_published": 4084.88
+    },
+    {
+      "slug": "hizqil",
+      "title": "حزقيل عليه السلام",
+      "position": 19,
+      "tag": "v20",
+      "complete": true,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-hizqil-01.m4a",
+          "bytes": 2265676,
+          "sha256": "dcd5ff36c4e86ffd860fa1d079635badaeb20cedc0c25c4d5f32c1ab80d5d9e4",
+          "duration_seconds": 544.64,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v20/yaqeen-qisas-hizqil-01.m4a"
+        }
+      ],
+      "parts": 1,
+      "total_duration_seconds": 544.64,
+      "total_bytes": 2265676,
+      "duration_seconds_published": 544.64
+    },
+    {
+      "slug": "shamwil",
+      "title": "شمويل عليه السلام",
+      "position": 21,
+      "tag": "v21",
+      "complete": true,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-shamwil-01.m4a",
+          "bytes": 2994866,
+          "sha256": "49d2eded193ce184baeaf595307b00418ea5d51dd19f0cfd89b300f610dfe76c",
+          "duration_seconds": 720.96,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v21/yaqeen-qisas-shamwil-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-shamwil-02.m4a",
+          "bytes": 2104729,
+          "sha256": "119afcbfa40f2d12f7f787e9067e08fc0326ed03f34069c54873618680130014",
+          "duration_seconds": 506.28,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v21/yaqeen-qisas-shamwil-02.m4a"
+        }
+      ],
+      "parts": 2,
+      "total_duration_seconds": 1227.24,
+      "total_bytes": 5099595,
+      "duration_seconds_published": 1227.24
+    },
+    {
+      "slug": "dawud",
+      "title": "داود عليه السلام",
+      "position": 22,
+      "tag": "v22",
+      "complete": true,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-dawud-01.m4a",
+          "bytes": 2923821,
+          "sha256": "a7c18f9df072b68fa158dbe2e28ce299337f23252d91f76a12002b38ea4922bd",
+          "duration_seconds": 702.8,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v22/yaqeen-qisas-dawud-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-dawud-02.m4a",
+          "bytes": 2835788,
+          "sha256": "34889d07d45798816fa378335eca6d1ab3852f87c02717ca05a062229e9c563e",
+          "duration_seconds": 681.24,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v22/yaqeen-qisas-dawud-02.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-dawud-03.m4a",
+          "bytes": 2922103,
+          "sha256": "74172ee70637fb2ad17da35ca633b9e1f193db89829556dcb51629a3d9db9adb",
+          "duration_seconds": 701.96,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v22/yaqeen-qisas-dawud-03.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-dawud-04.m4a",
+          "bytes": 1225420,
+          "sha256": "0c6a5d31d698139dee0ab0b51f9a885ebe3903ff54b1465921554e9e2f010824",
+          "duration_seconds": 294.32,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v22/yaqeen-qisas-dawud-04.m4a"
+        }
+      ],
+      "parts": 4,
+      "total_duration_seconds": 2380.32,
+      "total_bytes": 9907132,
+      "duration_seconds_published": 2380.32
+    },
+    {
+      "slug": "sulayman",
+      "title": "سليمان عليه السلام",
+      "position": 23,
+      "tag": "v23",
+      "complete": true,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-sulayman-01.m4a",
+          "bytes": 2529836,
+          "sha256": "305e493523c15275d04096c76485525532b7720f804c526ca68aee8b9b74e76b",
+          "duration_seconds": 607.84,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v23/yaqeen-qisas-sulayman-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-sulayman-02.m4a",
+          "bytes": 3016596,
+          "sha256": "634019b9804a3842fc8dec4f39e57e6aa0ab2154e68105356d59cb373d5d7a60",
+          "duration_seconds": 724.4,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v23/yaqeen-qisas-sulayman-02.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-sulayman-03.m4a",
+          "bytes": 3106249,
+          "sha256": "603320285d904a513d8f65deb2383d4dceb4486b710ed40d4e727dd765cc91bf",
+          "duration_seconds": 746.84,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v23/yaqeen-qisas-sulayman-03.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-sulayman-04.m4a",
+          "bytes": 2845291,
+          "sha256": "d3cdd485b902f9d39b7169be59f13aaf43bedcd85bbf182b110992d4ee34de0a",
+          "duration_seconds": 683.88,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v23/yaqeen-qisas-sulayman-04.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-sulayman-05.m4a",
+          "bytes": 2922389,
+          "sha256": "a20801a7e302ef480c01368a513a84bac643b96ae0e1743480901dddc5442968",
+          "duration_seconds": 703.36,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v23/yaqeen-qisas-sulayman-05.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-sulayman-06.m4a",
+          "bytes": 3063632,
+          "sha256": "3eaff0fc130a9734e15462dd745c4d6a31c7fd243729884897f895af87045cef",
+          "duration_seconds": 735.48,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v23/yaqeen-qisas-sulayman-06.m4a"
+        }
+      ],
+      "parts": 6,
+      "total_duration_seconds": 4201.8,
+      "total_bytes": 17483993,
+      "duration_seconds_published": 4201.8
+    },
+    {
+      "slug": "bayt",
+      "title": "بيت المقدس: خرابه وعمارته",
+      "position": 24,
+      "tag": "v24",
+      "complete": true,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-bayt-01.m4a",
+          "bytes": 2828801,
+          "sha256": "9a67eeed8b6f0b6803f908ef03923a7384673d7e0c0a9f8419ca3287e530605b",
+          "duration_seconds": 679.44,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v24/yaqeen-qisas-bayt-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-bayt-02.m4a",
+          "bytes": 2768644,
+          "sha256": "0b5eb09c4b5dda39ef6ad7593f84dd2ae4084ddaf9c85ce137c627cf8b775749",
+          "duration_seconds": 665.48,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v24/yaqeen-qisas-bayt-02.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-bayt-03.m4a",
+          "bytes": 2701076,
+          "sha256": "92511a2ec1ebaa3e0b52661d1b7db2a3d0d91a220f293fa530e67e12cf5e2f5a",
+          "duration_seconds": 649.32,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v24/yaqeen-qisas-bayt-03.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-bayt-04.m4a",
+          "bytes": 2176691,
+          "sha256": "c16dfe280c78f4c662e1df0c25ea9de769ce2f359b455096d109ab8e6fe26a22",
+          "duration_seconds": 523.0,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v24/yaqeen-qisas-bayt-04.m4a"
+        }
+      ],
+      "parts": 4,
+      "total_duration_seconds": 2517.24,
+      "total_bytes": 10475212,
+      "duration_seconds_published": 2517.24
+    },
+    {
+      "slug": "daniyal",
+      "title": "دانيال عليه السلام",
+      "position": 25,
+      "tag": "v25",
+      "complete": true,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-daniyal-01.m4a",
+          "bytes": 2471776,
+          "sha256": "1f8a940f0209988febb6927ebf7e484b3cd317fa44db8e011329094f0e5c7144",
+          "duration_seconds": 594.12,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v25/yaqeen-qisas-daniyal-01.m4a"
+        }
+      ],
+      "parts": 1,
+      "total_duration_seconds": 594.12,
+      "total_bytes": 2471776,
+      "duration_seconds_published": 594.12
+    },
+    {
+      "slug": "uzayr",
+      "title": "العزير",
+      "position": 26,
+      "tag": "v26",
+      "complete": true,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-uzayr-01.m4a",
+          "bytes": 3067295,
+          "sha256": "960e33dc1450950e5475199497c11ce6658a66ab6f7a02e41e6164f53650dfbb",
+          "duration_seconds": 737.36,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v26/yaqeen-qisas-uzayr-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-uzayr-02.m4a",
+          "bytes": 1096232,
+          "sha256": "616dde7baf0f2472d1e073db9211b5880c26863c2c6d00370d15240a7100e288",
+          "duration_seconds": 263.08,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v26/yaqeen-qisas-uzayr-02.m4a"
+        }
+      ],
+      "parts": 2,
+      "total_duration_seconds": 1000.44,
+      "total_bytes": 4163527,
+      "duration_seconds_published": 1000.44
+    },
+    {
+      "slug": "zakariya",
+      "title": "زكريا عليه السلام",
+      "position": 27,
+      "tag": "v27",
+      "complete": true,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-zakariya-01.m4a",
+          "bytes": 2752202,
+          "sha256": "8f762025a21ebc85d701c7194e75057e0cda43aabab57b236e7c6469a4d7e691",
+          "duration_seconds": 662.0,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v27/yaqeen-qisas-zakariya-01.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-zakariya-02.m4a",
+          "bytes": 2903345,
+          "sha256": "ab8009ec28d2cfa67ced83c7654db9a42637887d2aeb38d3ef8686c1cf34b319",
+          "duration_seconds": 696.8,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v27/yaqeen-qisas-zakariya-02.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-zakariya-03.m4a",
+          "bytes": 2877354,
+          "sha256": "306be8e2b07b0a7dc23c53a78123acec948601024a228ab7ba6e737f98968ba0",
+          "duration_seconds": 691.16,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v27/yaqeen-qisas-zakariya-03.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-zakariya-04.m4a",
+          "bytes": 2380338,
+          "sha256": "010018370e245417f4d3a23ce83f61ddc2257253106114854adbf730e7ca4f8c",
+          "duration_seconds": 572.2,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v27/yaqeen-qisas-zakariya-04.m4a"
+        }
+      ],
+      "parts": 4,
+      "total_duration_seconds": 2622.16,
+      "total_bytes": 10913239,
+      "duration_seconds_published": 2622.16
+    },
+    {
+      "slug": "alyasa",
+      "title": "اليسع عليه السلام",
+      "position": 20,
+      "tag": "v1",
+      "duration_seconds": 250.48,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-alyasa.m4a",
+          "bytes": 1043648,
+          "sha256": "4c9758f3085085f4f34c58ed033a2bccd3d84b7a2291314e415ac564c70d8579",
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v1/yaqeen-qisas-alyasa.m4a",
+          "duration_seconds": 250.48
+        }
+      ],
+      "parts": 1,
+      "total_bytes": 1043648,
+      "total_duration_seconds": 250.48,
+      "complete": true
+    },
+    {
+      "slug": "isa",
+      "title": "عيسى بن مريم عليه السلام",
+      "position": 28,
+      "tag": "v28",
+      "complete": false,
+      "parts": 1,
+      "assets": [
+        {
+          "file": "yaqeen-qisas-isa-01.m4a",
+          "bytes": 2407304,
+          "sha256": "1112770f260e85a4f5836c56253b5421de5b94e9684d4619ab53f03b0812b16d",
+          "duration_seconds": 578.52,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v28/yaqeen-qisas-isa-01.m4a"
+        }
+      ],
+      "total_duration_seconds": 578.52,
+      "total_bytes": 2407304,
+      "duration_seconds_published": 578.52
+    }
+  ]
+}
