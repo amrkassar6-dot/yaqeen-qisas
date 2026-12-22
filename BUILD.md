@@ -201,6 +201,7 @@ Split notes: 001 opened on the 16-character heading «يونس عليه السل
 Total: 4 assets, 1654.64 s (27:34), 6,887,007 bytes.
 | v17 | موسى عليه السلام | 16 | `yaqeen-qisas-musa-01.m4a` … `-34.m4a` (34 parts) | 6:54:35 |
 | v18 | يوشع عليه السلام | 17 | `yaqeen-qisas-yusha-01.m4a` … `-03.m4a` (3 parts) | 31:39 |
+| v19 | الخضر وإلياس عليهما السلام | 18 | `yaqeen-qisas-khidr-01.m4a` … `-06.m4a` (6 parts) | 1:08:04 |
 
 ### v17 موسى — the 34 assets as published
 
@@ -257,3 +258,18 @@ Split notes: 001 opened on the chapter heading «يوشع عليه السلام�
 Re-narrations during the chapter: 008's first render dropped its opening word «يَلْهَثْ» (a one-word fragment at the top of the file) and was re-rendered with the word forced and a pause after it, so the edition's verse-then-gloss repetition «…يلهث أو تتركه يلهث / يلهث: ذلك مثل القوم…» is intact. 013's first line opens on the edition's bracketed «[قَالَ :]» and the opening was forced.
 Segmentation note: clip 015 ended with a trailing page running head «يوشع عليه السلام» left over from the source's page break at the end of part 6. Read at the tail of a clip that merges straight into 016 it landed as a dangling phrase, so that head line was removed from 015 before narration (1,601 → 1,583 characters); it is a page head, not book text, and the same words are spoken at the chapter opening. Mid-clip running heads (003, 006, 010, 013) were read in place, as in earlier chapters.
 Total: 3 assets, 1899.12 s (31:39), 7,903,705 bytes.
+
+### v19 الخضر وإلياس — the 6 assets as published
+
+| File | Bytes | Seconds | sha256 |
+| --- | --- | --- | --- |
+| `yaqeen-qisas-khidr-01.m4a` | 2,904,195 | 697.84 | `b0c25c1ec263fabbf2e34ca55156f8f362ebc86132fca8316b603bf12964dfd6` |
+| `yaqeen-qisas-khidr-02.m4a` | 2,920,369 | 701.88 | `f981d576045e72085466be3a51efc263df86f36edf40035f995c00b89449deaa` |
+| `yaqeen-qisas-khidr-03.m4a` | 2,812,524 | 675.72 | `57b9acc8f7ea9043109e70c2bc43369246f3d8a4b5c9cbe2314a4302d5263d68` |
+| `yaqeen-qisas-khidr-04.m4a` | 2,745,223 | 660.12 | `04bde99af4eb38686ebbfa9433188454aa158af3ed86b8769aa65346678371f7` |
+| `yaqeen-qisas-khidr-05.m4a` | 2,777,231 | 668.28 | `f4b5d02baf45301c9edb60fd8a880b9816bc0de6b515cca77b3f0fad88ffe829` |
+| `yaqeen-qisas-khidr-06.m4a` | 2,835,162 | 681.04 | `cb2a8630061a65b304734bf674a8816773e94b73652bb802c76ad196377f0464` |
+
+Split notes: no clip in this chapter opens on a quotation mark and every clip carries balanced « », so all 37 clips rendered whole and no split or forced opening was needed. 001 opens on the section head «ذكر قصتي الخضر وإلياس عليهما السلام» rather than on the page running head «الخضر وإلياس عليهما السلام»: the two lines name the same pair, and joining them would announce the chapter twice in four seconds. The running head is stripped from every part, as usual. 036 starts mid-verse because the Qur'anic quotation opened at the end of 035 («حم تنزيل الكتاب من الله العزيز») and continues into it; 036 also carries the source's straight ASCII quote marks, one of which the edition leaves unclosed.
+Re-narrations during the chapter: 034's first render said «ولعجب أن الحاكم» instead of the source's «والعجب أن الحاكم» and was re-rendered with the opening forced. 036's first render failed because the speech generator hit its per-minute clip limit for the account; it was re-run singly and the re-run is what the release carries. 010 carries the edition's own spelling «الْخُضَرُ» in «فقال الْخُضَرُ: يا طالب العلم» where the chapter otherwise writes «الْخَضِرُ»; that inconsistency is the printed edition's and was left as printed.
+Total: 6 assets, 4084.88 s (1:08:04), 16,994,704 bytes.

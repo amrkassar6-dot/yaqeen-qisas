@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T23:36:48+03:00",
+  "updated": "2026-12-22T23:40:45+03:00",
   "book": {
     "title": "قصص الأنبياء",
     "author": "ابن كثير",
@@ -1186,7 +1186,7 @@
       "title": "الخضر وإلياس عليهما السلام",
       "position": 18,
       "tag": "v19",
-      "complete": false,
+      "complete": true,
       "assets": [
         {
           "file": "yaqeen-qisas-khidr-01.m4a",
@@ -1222,12 +1222,19 @@
           "sha256": "f4b5d02baf45301c9edb60fd8a880b9816bc0de6b515cca77b3f0fad88ffe829",
           "duration_seconds": 668.28,
           "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v19/yaqeen-qisas-khidr-05.m4a"
+        },
+        {
+          "file": "yaqeen-qisas-khidr-06.m4a",
+          "bytes": 2835162,
+          "sha256": "cb2a8630061a65b304734bf674a8816773e94b73652bb802c76ad196377f0464",
+          "duration_seconds": 681.04,
+          "url": "https://github.com/amrkassar6-dot/yaqeen-qisas/releases/download/v19/yaqeen-qisas-khidr-06.m4a"
         }
       ],
-      "parts": 5,
-      "total_duration_seconds": 3403.84,
-      "total_bytes": 14159542,
-      "duration_seconds_published": 3403.84
+      "parts": 6,
+      "total_duration_seconds": 4084.88,
+      "total_bytes": 16994704,
+      "duration_seconds_published": 4084.88
     },
     {
       "slug": "alyasa",
