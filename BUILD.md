@@ -102,3 +102,13 @@ The download must return 200 with the exact byte size, with no cookies and no to
 | `yaqeen-qisas-lut-03.m4a` | 2,246,810 | 540.84 | `a6f67a2a84941c7b695955001ac0a5ad731ff525cee7eb5f46ce9c228cbc8f08` |
 | `yaqeen-qisas-lut-04.m4a` | 2,060,907 | 495.64 | `02cb40b5276e68412483424d8657c521bfb315f09ee353d687f883dfbc455927` |
 | `yaqeen-qisas-lut-05.m4a` | 1,036,937 | 248.84 | `2d6aced65a68361005e9854f873d49e7569dcf768e6d1366babd92484bb99875` |
+| v9 | شعيب عليه السلام | 8 | `yaqeen-qisas-shuayb-01.m4a` … `-04.m4a` (4 parts) | 36:29 |
+
+### v9 شعيب — the 4 assets as published
+
+| File | Bytes | Seconds | sha256 |
+| --- | --- | --- | --- |
+| `yaqeen-qisas-shuayb-01.m4a` | 2,312,954 | 556.12 | `642f6748b30e40915447f6c846cc68f1ee5a5b88b6cc1f684726a3528c2ff402` |
+| `yaqeen-qisas-shuayb-02.m4a` | 1,892,756 | 454.96 | `37212fe545187f7bc0138c413b9b033cd24f3e9093ff2048fb21038100652f71` |
+| `yaqeen-qisas-shuayb-03.m4a` | 2,096,719 | 503.76 | `465f172d5949bfa4309618f11e132718869ddf8f9c52a16f3ecc9dd7518729a1` |
+| `yaqeen-qisas-shuayb-04.m4a` | 2,802,203 | 673.88 | `3e2618d2489a698b273a3cfcaa2afbcd92b03a667e1b7c2a5b7c29e7c4981830` |
